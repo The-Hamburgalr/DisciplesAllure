@@ -12,18 +12,18 @@ offset_bottom = 40.0
 
 [node name="Start" type="Button" parent="Button_Manager" unique_id=482791274]
 layout_mode = 0
-offset_left = 386.0
+offset_left = 385.0
 offset_top = 140.0
-offset_right = 752.0
+offset_right = 751.0
 offset_bottom = 268.0
 text = "Start"
 script = ExtResource("1_06t4h")
 
 [node name="Options" type="Button" parent="Button_Manager" unique_id=864224828]
 layout_mode = 0
-offset_left = 382.0
+offset_left = 385.0
 offset_top = 293.0
-offset_right = 747.0
+offset_right = 750.0
 offset_bottom = 420.0
 text = "Options"
 
