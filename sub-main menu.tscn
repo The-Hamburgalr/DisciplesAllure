@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dtdy6wcsjhkeu"]
+
+[ext_resource type="Script" uid="uid://djelal8cij2nb" path="res://button_manager.gd" id="1_m2mg4"]
+
+[node name="Game_level_1" type="Node2D" unique_id=945591984]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=798522614]
+offset_right = 1169.0
+offset_bottom = 676.0
+color = Color(0.2784314, 0.24705882, 0.1764706, 1)
+
+[node name="Button_manager" type="Control" parent="." unique_id=1561975866]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_m2mg4")
+
+[node name="Level_Menu" type="Button" parent="Button_manager" unique_id=796119461]
+layout_mode = 0
+offset_left = 397.0
+offset_top = 295.0
+offset_right = 689.0
+offset_bottom = 433.0
+text = "Level Select
+"
+
+[node name="Back_button" type="Button" parent="Button_manager" unique_id=1287689809]
+layout_mode = 0
+offset_left = 397.0
+offset_top = 473.0
+offset_right = 689.0
+offset_bottom = 611.0
+text = "Back
+
+"
+
+[node name="Select_Character" type="Button" parent="Button_manager" unique_id=1894297448]
+layout_mode = 0
+offset_left = 400.0
+offset_top = 123.0
+offset_right = 693.0
+offset_bottom = 261.0
+text = "Select Character"
+
+[connection signal="pressed" from="Button_manager/Level_Menu" to="Button_manager" method="_on_level_menu_pressed"]
+[connection signal="pressed" from="Button_manager/Back_button" to="Button_manager" method="_on_back_button_pressed"]
+[connection signal="pressed" from="Button_manager/Select_Character" to="Button_manager" method="_on_select_character_pressed"]

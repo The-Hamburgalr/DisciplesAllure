@@ -30,7 +30,7 @@ offset_left = 385.0
 offset_top = 293.0
 offset_right = 750.0
 offset_bottom = 420.0
-text = "Options"
+text = "Settings"
 
 [node name="Quit" type="Button" parent="Button_Manager" unique_id=2132552660]
 layout_mode = 0
