@@ -4,6 +4,11 @@
 
 [node name="Main_Menu" type="Node2D" unique_id=488219368]
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=489209342]
+offset_right = 1169.0
+offset_bottom = 676.0
+color = Color(0.2784314, 0.24705882, 0.1764706, 1)
+
 [node name="Button_Manager" type="Control" parent="." unique_id=1901716193]
 layout_mode = 3
 anchors_preset = 0
