@@ -1,15 +1,24 @@
 [gd_scene format=3 uid="uid://bsede5mieb7np"]
 
-[ext_resource type="Texture2D" uid="uid://c8yo3rn7l5nyg" path="res://bob.png" id="1_3hls8"]
 [ext_resource type="Script" uid="uid://cqs5at0itle1w" path="res://level_1.gd" id="1_hbghi"]
+[ext_resource type="Texture2D" uid="uid://badtiaxvy6sc7" path="res://yrkGs9.png" id="2_hn12h"]
+[ext_resource type="Texture2D" uid="uid://byib0g2gd6qwo" path="res://images.png" id="3_ihfcg"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_0ltdr"]
+[sub_resource type="QuadMesh" id="QuadMesh_5mbv7"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_5yajt"]
 
 [node name="level 1" type="Node2D" unique_id=384090324]
 script = ExtResource("1_hbghi")
 
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1408258223]
+position = Vector2(574.7859, 325.10303)
+scale = Vector2(1152.4283, -651.79407)
+mesh = SubResource("QuadMesh_5mbv7")
+texture = ExtResource("2_hn12h")
+
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=54475264]
-position = Vector2(56.125, 38.125)
-scale = Vector2(27.75, 25.75)
-mesh = SubResource("BoxMesh_0ltdr")
-texture = ExtResource("1_3hls8")
+position = Vector2(159, 562)
+scale = Vector2(169.81374, -84.87889)
+mesh = SubResource("QuadMesh_5yajt")
+texture = ExtResource("3_ihfcg")
