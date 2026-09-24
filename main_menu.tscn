@@ -2,6 +2,9 @@
 
 [ext_resource type="Script" uid="uid://cjoyuqpx2t4v" path="res://Main_menu.gd" id="1_06t4h"]
 [ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="1_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://c8yo3rn7l5nyg" path="res://bob.png" id="3_fu7sn"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_07lxg"]
 
 [node name="Main_Menu" type="Node2D" unique_id=488219368]
 
@@ -58,6 +61,12 @@ theme_override_font_sizes/font_size = 48
 text = "Disciples Allure"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=152145372]
+position = Vector2(917, 595)
+scale = Vector2(66.36365, 104.54813)
+mesh = SubResource("BoxMesh_07lxg")
+texture = ExtResource("3_fu7sn")
 
 [connection signal="pressed" from="Button_Manager/Start" to="Button_Manager/Start" method="_on_pressed"]
 [connection signal="pressed" from="Button_Manager/Options" to="Button_Manager/Start" method="_on_options_pressed"]

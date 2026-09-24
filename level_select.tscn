@@ -1,3 +1,23 @@
 [gd_scene format=3 uid="uid://dm25l3hca3nj6"]
 
 [node name="Level select" type="Node2D" unique_id=1980108123]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1647698510]
+offset_right = 1169.0
+offset_bottom = 676.0
+color = Color(0.2784314, 0.24705882, 0.1764706, 1)
+
+[node name="Control" type="Control" parent="." unique_id=1481567196]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Button" type="Button" parent="Control" unique_id=235037463]
+layout_mode = 0
+offset_left = 447.0
+offset_top = 208.0
+offset_right = 927.7203
+offset_bottom = 495.76553
+scale = Vector2(0.86952865, 0.7019604)
+text = "bob"

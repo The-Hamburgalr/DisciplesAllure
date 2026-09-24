@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bsede5mieb7np"]
+
+[ext_resource type="Texture2D" uid="uid://c8yo3rn7l5nyg" path="res://bob.png" id="1_3hls8"]
+[ext_resource type="Script" uid="uid://cqs5at0itle1w" path="res://level_1.gd" id="1_hbghi"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0ltdr"]
+
+[node name="level 1" type="Node2D" unique_id=384090324]
+script = ExtResource("1_hbghi")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=54475264]
+position = Vector2(56.125, 38.125)
+scale = Vector2(27.75, 25.75)
+mesh = SubResource("BoxMesh_0ltdr")
+texture = ExtResource("1_3hls8")
