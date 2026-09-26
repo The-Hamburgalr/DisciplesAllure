@@ -8,4 +8,4 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	get_window().content_scale_size = Vector2i(240, 160)
+	get_window().content_scale_size = Vector2i(288, 192)
