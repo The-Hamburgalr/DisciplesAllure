@@ -7,24 +7,22 @@ offset_right = 1155.0
 offset_bottom = 649.0
 color = Color(0.2784314, 0.24705882, 0.1764706, 1)
 
-[node name="Button" type="Button" parent="ColorRect" unique_id=168651212]
-layout_mode = 0
-offset_left = 33.0
-offset_top = 21.000004
-offset_right = 264.15976
-offset_bottom = 106.47487
-scale = Vector2(0.86952865, 0.7019604)
-text = "Backround music"
+[node name="button Control" type="Control" parent="." unique_id=2001435147]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
 
-[node name="Button" type="Button" parent="ColorRect/Button" unique_id=1669028318]
+[node name="Back" type="Button" parent="button Control" unique_id=1284846599]
 layout_mode = 0
-offset_top = 101.1453
-offset_right = 264.52222
-offset_bottom = 202.61697
+offset_left = 491.0
+offset_top = 455.0
+offset_right = 856.7154
+offset_bottom = 671.5365
 scale = Vector2(0.86952865, 0.7019604)
-text = "Sounds"
+text = "Back to Title Screen"
 
-[node name="Button2" type="Button" parent="ColorRect" unique_id=686134412]
+[node name="Button2" type="Button" parent="button Control" unique_id=686134412]
 layout_mode = 0
 offset_left = 32.0
 offset_top = 273.0
@@ -34,11 +32,20 @@ scale = Vector2(0.86952865, 0.7019604)
 text = "Brightness (Idk how to do
 a slider plz help steven)"
 
-[node name="Button3" type="Button" parent="ColorRect" unique_id=1284846599]
+[node name="Button" type="Button" parent="button Control" unique_id=1669028318]
 layout_mode = 0
-offset_left = 491.0
-offset_top = 455.0
-offset_right = 856.7154
-offset_bottom = 671.5365
+offset_left = 33.0
+offset_top = 92.0
+offset_right = 297.52222
+offset_bottom = 193.47168
 scale = Vector2(0.86952865, 0.7019604)
-text = "Back to Title Screen"
+text = "Sounds"
+
+[node name="Button3" type="Button" parent="button Control" unique_id=168651212]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 21.000004
+offset_right = 264.15976
+offset_bottom = 106.47487
+scale = Vector2(0.86952865, 0.7019604)
+text = "Backround music"
