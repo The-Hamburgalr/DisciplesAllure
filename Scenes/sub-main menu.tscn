@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dtdy6wcsjhkeu"]
 
-[ext_resource type="Script" uid="uid://djelal8cij2nb" path="res://button_manager.gd" id="1_m2mg4"]
+[ext_resource type="Script" uid="uid://djelal8cij2nb" path="res://Scripts/button_manager.gd" id="1_l4tfw"]
 
 [node name="Game_level_1" type="Node2D" unique_id=945591984]
 
@@ -14,7 +14,7 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-script = ExtResource("1_m2mg4")
+script = ExtResource("1_l4tfw")
 
 [node name="Level_Menu" type="Button" parent="Button_manager" unique_id=796119461]
 layout_mode = 0
