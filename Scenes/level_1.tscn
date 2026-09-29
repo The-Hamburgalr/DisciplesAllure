@@ -8,6 +8,11 @@
 
 [sub_resource type="QuadMesh" id="QuadMesh_5yajt"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_so1ba"]
+size = Vector2(45, 100)
+
+[sub_resource type="QuadMesh" id="QuadMesh_so1ba"]
+
 [node name="level 1" type="Node2D" unique_id=384090324]
 script = ExtResource("1_xfk5q")
 
@@ -22,3 +27,18 @@ position = Vector2(159, 562)
 scale = Vector2(169.81374, -84.87889)
 mesh = SubResource("QuadMesh_5yajt")
 texture = ExtResource("3_6444e")
+
+[node name="Character control" type="Control" parent="." unique_id=116049713]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="Character control" unique_id=668198576]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Character control/CharacterBody2D" unique_id=1515587030]
+position = Vector2(12.5, 40)
+shape = SubResource("RectangleShape2D_so1ba")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Character control/CharacterBody2D" unique_id=1272935079]
+mesh = SubResource("QuadMesh_so1ba")
