@@ -3,16 +3,22 @@
 [ext_resource type="Script" uid="uid://cqs5at0itle1w" path="res://Scripts/level_1.gd" id="1_xfk5q"]
 [ext_resource type="Texture2D" uid="uid://badtiaxvy6sc7" path="res://Images/yrkGs9.png" id="2_7p6j4"]
 [ext_resource type="Texture2D" uid="uid://byib0g2gd6qwo" path="res://Images/images.png" id="3_6444e"]
+[ext_resource type="Texture2D" uid="uid://0yh3mgqjq7xv" path="res://Images/Main Character Design.webp" id="4_7p6j4"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_5mbv7"]
 
 [sub_resource type="QuadMesh" id="QuadMesh_5yajt"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_so1ba"]
+size = Vector2(3.25, 28)
+
+[sub_resource type="QuadMesh" id="QuadMesh_so1ba"]
+
 [node name="level 1" type="Node2D" unique_id=384090324]
 script = ExtResource("1_xfk5q")
 
 [node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=1408258223]
-position = Vector2(574.7859, 325.10303)
+position = Vector2(575, 324)
 scale = Vector2(1152.4283, -651.79407)
 mesh = SubResource("QuadMesh_5mbv7")
 texture = ExtResource("2_7p6j4")
@@ -22,3 +28,21 @@ position = Vector2(159, 562)
 scale = Vector2(169.81374, -84.87889)
 mesh = SubResource("QuadMesh_5yajt")
 texture = ExtResource("3_6444e")
+
+[node name="Character control" type="Control" parent="." unique_id=116049713]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="Character control" unique_id=668198576]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Character control/CharacterBody2D" unique_id=1515587030]
+position = Vector2(8, 16)
+shape = SubResource("RectangleShape2D_so1ba")
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="Character control/CharacterBody2D" unique_id=1272935079]
+position = Vector2(75.00001, 45.000004)
+rotation = -3.139045
+mesh = SubResource("QuadMesh_so1ba")
+texture = ExtResource("4_7p6j4")
