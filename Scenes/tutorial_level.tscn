@@ -7,7 +7,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_71vtc"]
 size = Vector2(134, 131)
 
-[node name="Node2D" type="Node2D" unique_id=282026790]
+[node name="root_tutorial" type="Node2D" unique_id=282026790]
 
 [node name="YrkGs9" type="Sprite2D" parent="." unique_id=502468042]
 position = Vector2(578.625, 324)
