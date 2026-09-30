@@ -1,17 +1,19 @@
 [gd_scene format=3 uid="uid://c84ccukgtftx7"]
 
 [ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="1_1ehe0"]
+[ext_resource type="Texture2D" uid="uid://bvvxvw6cemg2w" path="res://Images/Title Backround Start 2.png" id="1_ce3w2"]
 [ext_resource type="Script" uid="uid://cjoyuqpx2t4v" path="res://Scripts/Main_menu.gd" id="2_1ehe0"]
-[ext_resource type="Texture2D" uid="uid://c8yo3rn7l5nyg" path="res://Images/bob.png" id="3_n45e2"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_07lxg"]
+[sub_resource type="QuadMesh" id="QuadMesh_so1ba"]
 
 [node name="Main_Menu" type="Node2D" unique_id=488219368]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=489209342]
-offset_right = 1169.0
-offset_bottom = 676.0
-color = Color(0.2784314, 0.24705882, 0.1764706, 1)
+[node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=113919883]
+position = Vector2(576.23755, 324.72052)
+rotation = -3.1434112
+scale = Vector2(-1156.6891, 652.55646)
+mesh = SubResource("QuadMesh_so1ba")
+texture = ExtResource("1_ce3w2")
 
 [node name="Button_Manager" type="Control" parent="." unique_id=1901716193]
 layout_mode = 3
@@ -21,10 +23,10 @@ offset_bottom = 40.0
 
 [node name="Start" type="Button" parent="Button_Manager" unique_id=482791274]
 layout_mode = 0
-offset_left = 385.0
-offset_top = 140.0
-offset_right = 751.0
-offset_bottom = 268.0
+offset_left = 390.0
+offset_top = 478.0
+offset_right = 756.0
+offset_bottom = 606.0
 theme_override_fonts/font = ExtResource("1_1ehe0")
 theme_override_font_sizes/font_size = 21
 text = "Start"
@@ -32,41 +34,23 @@ script = ExtResource("2_1ehe0")
 
 [node name="Options" type="Button" parent="Button_Manager" unique_id=864224828]
 layout_mode = 0
-offset_left = 385.0
-offset_top = 293.0
-offset_right = 750.0
-offset_bottom = 420.0
+offset_left = 775.0
+offset_top = 478.0
+offset_right = 1140.0
+offset_bottom = 605.0
 theme_override_fonts/font = ExtResource("1_1ehe0")
 theme_override_font_sizes/font_size = 21
 text = "Settings"
 
 [node name="Quit" type="Button" parent="Button_Manager" unique_id=2132552660]
 layout_mode = 0
-offset_left = 385.0
-offset_top = 445.0
-offset_right = 749.0
-offset_bottom = 573.0
+offset_left = 11.0
+offset_top = 478.0
+offset_right = 375.0
+offset_bottom = 606.0
 theme_override_fonts/font = ExtResource("1_1ehe0")
 theme_override_font_sizes/font_size = 21
 text = "Quit"
-
-[node name="Label" type="Label" parent="Button_Manager" unique_id=1812165406]
-layout_mode = 0
-offset_left = 245.0
-offset_top = 13.0
-offset_right = 905.0
-offset_bottom = 130.0
-theme_override_fonts/font = ExtResource("1_1ehe0")
-theme_override_font_sizes/font_size = 48
-text = "Disciples Allure"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=152145372]
-position = Vector2(917, 595)
-scale = Vector2(66.36365, 104.54813)
-mesh = SubResource("BoxMesh_07lxg")
-texture = ExtResource("3_n45e2")
 
 [connection signal="pressed" from="Button_Manager/Start" to="Button_Manager/Start" method="_on_pressed"]
 [connection signal="pressed" from="Button_Manager/Options" to="Button_Manager/Start" method="_on_options_pressed"]
