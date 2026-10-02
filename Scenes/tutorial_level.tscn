@@ -1,29 +1,24 @@
-[gd_scene format=3 uid="uid://cr52eh3l63kve"]
+[gd_scene format=3 uid="uid://daskpnucj5mp2"]
 
-[ext_resource type="Texture2D" uid="uid://badtiaxvy6sc7" path="res://Images/yrkGs9.png" id="1_sp2du"]
-[ext_resource type="Texture2D" uid="uid://b1o0aaipekv6l" path="res://Images/icon.svg" id="2_3hotv"]
-[ext_resource type="PackedScene" uid="uid://dn8320jldxhi5" path="res://Scenes/MainCharacter.tscn" id="3_2dagw"]
+[ext_resource type="Texture2D" uid="uid://badtiaxvy6sc7" path="res://Images/yrkGs9.png" id="1_o8ev7"]
+[ext_resource type="PackedScene" uid="uid://cr52eh3l63kve" path="res://Scenes/main_character.tscn" id="2_k8hhx"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_71vtc"]
-size = Vector2(134, 131)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_so1ba"]
+size = Vector2(1151, 28)
 
-[node name="root_tutorial" type="Node2D" unique_id=282026790]
+[node name="tutorial_level" type="Node2D" unique_id=231228710]
 
-[node name="YrkGs9" type="Sprite2D" parent="." unique_id=502468042]
-position = Vector2(578.625, 324)
-scale = Vector2(3.6468253, 2.6239998)
-texture = ExtResource("1_sp2du")
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1099222900]
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=893060566]
-position = Vector2(64, 714)
-metadata/_edit_group_ = true
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1748410639]
+texture_filter = 1
+position = Vector2(576.25, 323)
+scale = Vector2(3.6555555, 2.608)
+texture = ExtResource("1_o8ev7")
 
-[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1428060541]
-texture = ExtResource("2_3hotv")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1368601160]
+position = Vector2(575.5, 624)
+shape = SubResource("RectangleShape2D_so1ba")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=621234020]
-position = Vector2(1, -0.5)
-shape = SubResource("RectangleShape2D_71vtc")
-
-[node name="Player1" parent="." unique_id=1024403850 instance=ExtResource("3_2dagw")]
-position = Vector2(269, 527)
+[node name="CharacterBody2D" parent="." unique_id=1697114970 instance=ExtResource("2_k8hhx")]
+position = Vector2(69, 558)
