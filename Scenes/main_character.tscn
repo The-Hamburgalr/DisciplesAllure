@@ -34,3 +34,10 @@ shape = SubResource("RectangleShape2D_k8hhx")
 
 [node name="Jump" type="AudioStreamPlayer2D" parent="." unique_id=1212600558]
 stream = ExtResource("3_b8nu6")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=2088831398]
+position = Vector2(0, -233)
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+drag_left_margin = 0.1
+drag_right_margin = 0.1

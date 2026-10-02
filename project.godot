@@ -13,6 +13,7 @@ config_version=5
 config/name="Disciples Allure"
 run/main_scene="uid://c84ccukgtftx7"
 config/features=PackedStringArray("4.7", "Forward Plus")
+boot_splash/image="uid://cna6w3vcyhyai"
 config/icon="res://Images/icon.svg"
 
 [display]

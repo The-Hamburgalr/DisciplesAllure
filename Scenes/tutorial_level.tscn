@@ -22,6 +22,3 @@ shape = SubResource("RectangleShape2D_so1ba")
 
 [node name="CharacterBody2D" parent="." unique_id=1697114970 instance=ExtResource("2_k8hhx")]
 position = Vector2(69, 558)
-
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=904900679]
-position = Vector2(507, -235)
