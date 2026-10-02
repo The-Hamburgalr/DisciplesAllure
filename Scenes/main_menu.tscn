@@ -9,6 +9,7 @@
 [node name="Main_Menu" type="Node2D" unique_id=488219368]
 
 [node name="MeshInstance2D2" type="MeshInstance2D" parent="." unique_id=113919883]
+texture_filter = 1
 position = Vector2(576.23755, 324.72052)
 rotation = -3.1434112
 scale = Vector2(-1156.6891, 652.55646)

@@ -13,7 +13,7 @@ func _process(delta: float) -> void:
 
 func _on_pressed() -> void:
 	#sorry I messed up this is when the start button is pressed
-	get_tree().change_scene_to_file("res://Scenes/sub-main menu.tscn")
+	get_tree().change_scene_to_file("res://Scenes/tutorial_level.tscn")
 	#if more levels get added we could change that to a save screen
 	
 
