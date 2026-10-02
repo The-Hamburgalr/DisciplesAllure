@@ -21,6 +21,10 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
+focus_neighbor_left = NodePath("quit")
+focus_neighbor_top = NodePath("Start")
+focus_neighbor_right = NodePath("options")
+focus_mode = 2
 script = ExtResource("2_ce3w2")
 
 [node name="quit" type="Button" parent="Control" unique_id=609217577]
