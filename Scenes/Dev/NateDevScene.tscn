@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://di0ltyoj5iih1"]
+
+[ext_resource type="Texture2D" uid="uid://bvvxvw6cemg2w" path="res://Images/Title Backround Start 2.png" id="1_54okl"]
+[ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="2_63auu"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_arpap"]
+
+[node name="NateDevScene" type="Node2D" unique_id=1594370862]
+
+[node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1125204012]
+texture_filter = 1
+position = Vector2(576.9344, 324.9754)
+rotation = 3.1415927
+scale = Vector2(-1152.8987, 649.0491)
+mesh = SubResource("QuadMesh_arpap")
+texture = ExtResource("1_54okl")
+
+[node name="quit" type="Button" parent="." unique_id=520026688]
+texture_filter = 1
+offset_left = 30.0
+offset_top = 544.0
+offset_right = 209.0
+offset_bottom = 637.0
+theme_override_fonts/font = ExtResource("2_63auu")
+theme_override_font_sizes/font_size = 25
+text = "Quit
+"
+metadata/_edit_use_anchors_ = true
+
+[node name="options" type="Button" parent="." unique_id=1647241295]
+texture_filter = 1
+offset_left = 25.0
+offset_top = 446.0
+offset_right = 204.0
+offset_bottom = 539.0
+theme_override_fonts/font = ExtResource("2_63auu")
+theme_override_font_sizes/font_size = 25
+text = "Settings
+"
+metadata/_edit_use_anchors_ = true
