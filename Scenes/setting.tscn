@@ -18,10 +18,10 @@ script = ExtResource("1_h44gi")
 
 [node name="Back" type="Button" parent="button Control" unique_id=1284846599]
 layout_mode = 0
-offset_left = 491.0
-offset_top = 455.0
-offset_right = 856.7154
-offset_bottom = 671.5365
+offset_left = 37.00003
+offset_top = 233.00002
+offset_right = 301.00003
+offset_bottom = 334.0
 scale = Vector2(0.86952865, 0.7019604)
 text = "Back to Title Screen"
 
@@ -29,8 +29,8 @@ text = "Back to Title Screen"
 layout_mode = 0
 offset_left = 34.0
 offset_top = 121.00001
-offset_right = 298.52222
-offset_bottom = 222.47168
+offset_right = 298.0
+offset_bottom = 222.0
 scale = Vector2(0.86952865, 0.7019604)
 text = "Sounds"
 
@@ -38,8 +38,8 @@ text = "Sounds"
 layout_mode = 0
 offset_left = 33.0
 offset_top = 21.000004
-offset_right = 298.66116
-offset_bottom = 132.11739
+offset_right = 297.0
+offset_bottom = 122.0
 scale = Vector2(0.86952865, 0.7019604)
 text = "Backround music"
 
