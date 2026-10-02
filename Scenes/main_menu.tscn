@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c84ccukgtftx7"]
 
-[ext_resource type="Texture2D" uid="uid://bvvxvw6cemg2w" path="res://Images/Title Backround Start 2.png" id="1_48xlc"]
+[ext_resource type="Texture2D" uid="uid://dwh1qs58b1md6" path="res://Images/Title Backround Start Resized Final.png" id="1_1ehe0"]
 [ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="2_1ehe0"]
 [ext_resource type="Script" uid="uid://7nmxn0wixnhh" path="res://Scripts/main_menu.gd" id="2_ce3w2"]
 
@@ -14,7 +14,7 @@ position = Vector2(576.9344, 324.9754)
 rotation = 3.1415927
 scale = Vector2(-1152.8987, 649.0491)
 mesh = SubResource("QuadMesh_so1ba")
-texture = ExtResource("1_48xlc")
+texture = ExtResource("1_1ehe0")
 
 [node name="Control" type="Control" parent="." unique_id=424024459]
 layout_mode = 3
@@ -33,9 +33,9 @@ texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.15
-anchor_top = 0.2
+anchor_top = 0.525
 anchor_right = -0.15
-anchor_bottom = 0.2
+anchor_bottom = -0.05
 offset_left = 30.0
 offset_top = 544.0
 offset_right = 209.0
@@ -50,10 +50,10 @@ metadata/_edit_use_anchors_ = true
 texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.2
-anchor_top = 0.2
-anchor_right = 0.2
-anchor_bottom = 0.2
+anchor_left = 0.1
+anchor_top = 0.525
+anchor_right = 0.1
+anchor_bottom = 0.25
 offset_left = 20.0
 offset_top = 350.0
 offset_right = 199.0
@@ -68,8 +68,10 @@ metadata/_edit_use_anchors_ = true
 texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
-anchor_top = 0.175
-anchor_bottom = 0.175
+anchor_left = -0.025
+anchor_top = 0.6
+anchor_right = -0.025
+anchor_bottom = 0.225
 offset_left = 25.0
 offset_top = 446.0
 offset_right = 204.0
