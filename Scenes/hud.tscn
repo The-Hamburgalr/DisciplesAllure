@@ -7,3 +7,23 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[node name="Mana" type="ProgressBar" parent="." unique_id=1211037539]
+texture_filter = 1
+layout_mode = 0
+offset_left = 33.0
+offset_top = 28.0
+offset_right = 344.0
+offset_bottom = 55.0
+fill_mode = 1
+show_percentage = false
+
+[node name="Health" type="ProgressBar" parent="." unique_id=759265087]
+texture_filter = 1
+layout_mode = 0
+offset_left = 732.0
+offset_top = 28.0
+offset_right = 1111.0
+offset_bottom = 55.0
+fill_mode = 1
+show_percentage = false
