@@ -27,10 +27,10 @@ text = "Back to Title Screen"
 
 [node name="Button" type="Button" parent="button Control" unique_id=1669028318]
 layout_mode = 0
-offset_left = 34.0
-offset_top = 121.00001
-offset_right = 298.0
-offset_bottom = 222.0
+offset_left = 296.0
+offset_top = 117.0
+offset_right = 560.0
+offset_bottom = 218.0
 scale = Vector2(0.86952865, 0.7019604)
 text = "Sounds"
 
