@@ -4,6 +4,7 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -850.0
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
+@onready var staff: AnimatedSprite2D = $staff
 @onready var jump: AudioStreamPlayer2D = $Jump
 
 
@@ -44,5 +45,7 @@ func _physics_process(delta: float) -> void:
 	
 	if direction == 1.0:
 		animated_sprite_2d.flip_h = false
+		staff.flip_h=false
 	elif direction == -1.0:
 		animated_sprite_2d.flip_h = true
+		staff.flip_h=true
