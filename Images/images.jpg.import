@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0yh3mgqjq7xv"
-path="res://.godot/imported/Main Character Design.webp-90d79f44fbd0b174b6beeb03f2074863.ctex"
+uid="uid://b6uigy6ka0oq4"
+path="res://.godot/imported/images.jpg-8867a0e9305dfe309ceabcbabd1f72c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Images/Main Character Design.webp"
-dest_files=["res://.godot/imported/Main Character Design.webp-90d79f44fbd0b174b6beeb03f2074863.ctex"]
+source_file="res://Images/images.jpg"
+dest_files=["res://.godot/imported/images.jpg-8867a0e9305dfe309ceabcbabd1f72c1.ctex"]
 
 [params]
 

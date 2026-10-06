@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://daqrv10n0d8ww"]
+
+[ext_resource type="Texture2D" uid="uid://qclkd587gcow" path="res://Images/Animation/Fireball.png" id="1_xi7wk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0mxqg"]
+atlas = ExtResource("1_xi7wk")
+region = Rect2(0, 1536, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ne4qj"]
+atlas = ExtResource("1_xi7wk")
+region = Rect2(0, 768, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hcgvv"]
+atlas = ExtResource("1_xi7wk")
+region = Rect2(0, 0, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cpagb"]
+atlas = ExtResource("1_xi7wk")
+region = Rect2(768, 0, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h3yyx"]
+atlas = ExtResource("1_xi7wk")
+region = Rect2(768, 768, 768, 768)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0ltdr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0mxqg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ne4qj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hcgvv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cpagb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h3yyx")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 4.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ltdr"]
+size = Vector2(166, 72)
+
+[node name="fireball" type="CharacterBody2D" unique_id=1464494513]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1618101785]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_0ltdr")
+frame_progress = 0.003216263
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1807959045]
+position = Vector2(73, -1)
+shape = SubResource("RectangleShape2D_0ltdr")
