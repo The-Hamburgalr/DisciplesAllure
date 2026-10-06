@@ -18,19 +18,19 @@ script = ExtResource("1_h44gi")
 
 [node name="Back" type="Button" parent="button Control" unique_id=1284846599]
 layout_mode = 0
-offset_left = 37.00003
-offset_top = 233.00002
-offset_right = 301.00003
-offset_bottom = 334.0
+offset_left = 37.0
+offset_top = 220.00002
+offset_right = 301.0
+offset_bottom = 321.0
 scale = Vector2(0.86952865, 0.7019604)
 text = "Back to Title Screen"
 
 [node name="Button" type="Button" parent="button Control" unique_id=1669028318]
 layout_mode = 0
-offset_left = 296.0
-offset_top = 117.0
-offset_right = 560.0
-offset_bottom = 218.0
+offset_left = 35.0
+offset_top = 119.00001
+offset_right = 299.0
+offset_bottom = 220.0
 scale = Vector2(0.86952865, 0.7019604)
 text = "Sounds"
 
