@@ -1,46 +1,65 @@
 [gd_scene format=3 uid="uid://dhrokj0yhib4g"]
 
+[ext_resource type="Texture2D" uid="uid://doqooxfw7fy2g" path="res://Images/brzozkamarcin-beach-9332711.jpg" id="1_47wfv"]
 [ext_resource type="Script" uid="uid://3etoa6fucc1o" path="res://Scripts/settings.gd" id="1_h44gi"]
 
 [node name="Setting" type="Node2D" unique_id=1624474759]
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1371960986]
-offset_right = 1155.0
-offset_bottom = 649.0
-color = Color(0.2784314, 0.24705882, 0.1764706, 1)
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1516698429]
+position = Vector2(575.99994, 323.5)
+scale = Vector2(0.22500001, 0.12675782)
+texture = ExtResource("1_47wfv")
 
 [node name="button Control" type="Control" parent="." unique_id=2001435147]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 853.0
+offset_top = 228.0
+offset_right = 1149.0
+offset_bottom = 534.0
 script = ExtResource("1_h44gi")
 
 [node name="Back" type="Button" parent="button Control" unique_id=1284846599]
-layout_mode = 0
-offset_left = 37.0
-offset_top = 220.00002
-offset_right = 301.0
-offset_bottom = 321.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.125
+anchor_top = 0.71900004
+anchor_right = 0.901
+anchor_bottom = 1.0
+offset_top = -0.01399231
+offset_right = 34.303986
+offset_bottom = 15.0
 scale = Vector2(0.86952865, 0.7019604)
 text = "Back to Title Screen"
 
-[node name="Button" type="Button" parent="button Control" unique_id=1669028318]
-layout_mode = 0
-offset_left = 35.0
-offset_top = 119.00001
-offset_right = 299.0
-offset_bottom = 220.0
+[node name="Sound" type="Button" parent="button Control" unique_id=1669028318]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.11800001
+anchor_top = 0.38900003
+anchor_right = 0.89400005
+anchor_bottom = 0.62100005
+offset_left = 0.071998596
+offset_top = -0.03400421
+offset_right = 34.375977
+offset_bottom = 29.973984
 scale = Vector2(0.86952865, 0.7019604)
 text = "Sounds"
 
-[node name="Button3" type="Button" parent="button Control" unique_id=168651212]
-layout_mode = 0
-offset_left = 33.0
-offset_top = 21.000004
-offset_right = 297.0
-offset_bottom = 122.0
+[node name="BackgroundMusic" type="Button" parent="button Control" unique_id=168651212]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.11100001
+anchor_top = 0.069000006
+anchor_right = 0.887
+anchor_bottom = 0.3
+offset_left = 0.14399719
+offset_top = -0.11399841
+offset_right = 34.447998
+offset_bottom = 30.199997
 scale = Vector2(0.86952865, 0.7019604)
 text = "Backround music"
 
 [connection signal="pressed" from="button Control/Back" to="button Control" method="_on_back_pressed"]
+[connection signal="pressed" from="button Control/Sound" to="button Control" method="_on_sound_pressed"]
+[connection signal="pressed" from="button Control/BackgroundMusic" to="button Control" method="_on_background_music_pressed"]

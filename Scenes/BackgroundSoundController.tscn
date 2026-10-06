@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dvc117w2pavm6"]
+
+[ext_resource type="Texture2D" uid="uid://doqooxfw7fy2g" path="res://Images/brzozkamarcin-beach-9332711.jpg" id="1_n37wj"]
+
+[node name="BackgroundSoundController" type="Control" unique_id=1471982960]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=649559027]
+position = Vector2(576.5, 323.49997)
+scale = Vector2(0.22480468, 0.1263672)
+texture = ExtResource("1_n37wj")
