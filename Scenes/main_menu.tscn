@@ -23,7 +23,6 @@ offset_right = 40.0
 offset_bottom = 40.0
 focus_neighbor_left = NodePath("quit")
 focus_neighbor_top = NodePath("Start")
-focus_neighbor_right = NodePath("options")
 focus_mode = 2
 script = ExtResource("2_ce3w2")
 metadata/_edit_use_anchors_ = true
@@ -33,9 +32,9 @@ texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
 anchor_left = -0.15
-anchor_top = 0.525
+anchor_top = -0.275
 anchor_right = -0.15
-anchor_bottom = -0.05
+anchor_bottom = -0.275
 offset_left = 30.0
 offset_top = 544.0
 offset_right = 209.0
@@ -51,9 +50,9 @@ texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.1
-anchor_top = 0.525
+anchor_top = 1.15
 anchor_right = 0.1
-anchor_bottom = 0.25
+anchor_bottom = 1.15
 offset_left = 20.0
 offset_top = 350.0
 offset_right = 199.0
@@ -64,24 +63,5 @@ text = "Start
 "
 metadata/_edit_use_anchors_ = true
 
-[node name="options" type="Button" parent="Control" unique_id=522242996]
-texture_filter = 1
-layout_mode = 1
-anchors_preset = -1
-anchor_left = -0.025
-anchor_top = 0.6
-anchor_right = -0.025
-anchor_bottom = 0.225
-offset_left = 25.0
-offset_top = 446.0
-offset_right = 204.0
-offset_bottom = 539.0
-theme_override_fonts/font = ExtResource("2_1ehe0")
-theme_override_font_sizes/font_size = 25
-text = "Settings
-"
-metadata/_edit_use_anchors_ = true
-
 [connection signal="pressed" from="Control/quit" to="Control" method="_on_quit_pressed"]
 [connection signal="pressed" from="Control/Start" to="Control" method="_on_start_pressed"]
-[connection signal="pressed" from="Control/options" to="Control" method="_on_options_pressed"]
