@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://dvc117w2pavm6"]
 
+[ext_resource type="Script" uid="uid://dbkendmeue033" path="res://Scenes/sounds_controller.gd" id="1_bh6xa"]
 [ext_resource type="Texture2D" uid="uid://doqooxfw7fy2g" path="res://Images/brzozkamarcin-beach-9332711.jpg" id="1_n37wj"]
+[ext_resource type="PackedScene" uid="uid://cxqjqieej5rxn" path="res://Scenes/SoundsController.tscn" id="3_bkmkn"]
 
 [node name="BackgroundSoundController" type="Control" unique_id=1471982960]
 layout_mode = 3
@@ -9,8 +11,16 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_bh6xa")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=649559027]
 position = Vector2(576.5, 323.49997)
 scale = Vector2(0.22480468, 0.1263672)
 texture = ExtResource("1_n37wj")
+
+[node name="HSlider" parent="Sprite2D" unique_id=635479001 instance=ExtResource("3_bkmkn")]
+offset_left = 767.33276
+offset_top = 637.0327
+offset_right = 1028.3328
+offset_bottom = 754.0327
+backgroundSound = "backgroundMusic"
