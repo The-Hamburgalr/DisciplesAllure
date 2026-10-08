@@ -45,7 +45,7 @@ func _physics_process(delta: float) -> void:
 	
 	if direction == 1.0:
 		animated_sprite_2d.flip_h = false
-		staff.flip_h=false
+		
 	elif direction == -1.0:
 		animated_sprite_2d.flip_h = true
-		staff.flip_h=true
+		
