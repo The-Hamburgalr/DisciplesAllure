@@ -85,6 +85,23 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_07lxg"]
+particle_flag_disable_z = true
+gravity = Vector3(0, -150, 0)
+tangential_accel_min = -100.0
+tangential_accel_max = 9.579998
+scale_over_velocity_max = 323.08
+turbulence_enabled = true
+turbulence_noise_strength = 5.18
+turbulence_noise_scale = 0.0
+turbulence_noise_speed_random = 4.0
+turbulence_influence_min = 0.060000002
+turbulence_influence_max = 0.20600002
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_0ltdr"]
+particle_flag_disable_z = true
+gravity = Vector3(0, 98, 0)
+
 [node name="CharacterBody2D" type="CharacterBody2D" unique_id=1697114970]
 script = ExtResource("1_k8hhx")
 
@@ -130,26 +147,12 @@ frame_progress = 0.7437028
 centered = false
 offset = Vector2(-15.605, -29.915)
 
-[node name="blue" type="CPUParticles2D" parent="Control" unique_id=1083132804]
-position = Vector2(-4, -5)
-amount = 7
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Control" unique_id=1019582008]
+position = Vector2(-4, -4)
+rotation = 1.4989015
 texture = ExtResource("5_q6spo")
-lifetime = 0.9
-gravity = Vector2(-300, -146.265)
-initial_velocity_max = 79.21
-orbit_velocity_min = -0.35
-orbit_velocity_max = -0.35
-linear_accel_min = -145.5
-linear_accel_max = -142.55
+process_material = SubResource("ParticleProcessMaterial_07lxg")
 
-[node name="blue2" type="CPUParticles2D" parent="Control" unique_id=551640184]
-position = Vector2(-4, -5)
-amount = 10
+[node name="GPUParticles2D2" type="GPUParticles2D" parent="Control" unique_id=848957424]
 texture = ExtResource("6_fsers")
-lifetime = 0.9
-gravity = Vector2(-300, -146.265)
-initial_velocity_max = 79.21
-orbit_velocity_min = -0.35
-orbit_velocity_max = -0.35
-linear_accel_min = -145.5
-linear_accel_max = -142.55
+process_material = SubResource("ParticleProcessMaterial_0ltdr")
