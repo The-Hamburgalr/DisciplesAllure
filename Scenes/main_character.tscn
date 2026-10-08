@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bbkm12wcyu3af" path="res://Images/Main Character Design.png" id="2_7t4b2"]
 [ext_resource type="AudioStream" uid="uid://bht33oxh4i5ha" path="res://Sounds/871706__cat-fox_alex__8-bit-fx_jump-3.wav" id="3_b8nu6"]
 [ext_resource type="Texture2D" uid="uid://daaxoxmpiw1jk" path="res://Images/Animation/Staff Animate.png" id="4_keg3j"]
+[ext_resource type="Texture2D" uid="uid://cjemetsn2w5vr" path="res://Images/particals/staff parical.png" id="5_nlild"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_so1ba"]
 animations = [{
@@ -18,6 +19,10 @@ animations = [{
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_k8hhx"]
 size = Vector2(37, 98)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_q6spo"]
+particle_flag_disable_z = true
+gravity = Vector3(0, 98, 0)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nlild"]
 atlas = ExtResource("4_keg3j")
@@ -108,12 +113,26 @@ drag_horizontal_enabled = true
 drag_left_margin = 0.1
 drag_right_margin = 0.1
 
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1832937706]
+position = Vector2(37, -23.999998)
+scale = Vector2(1.7500001, 1.5156251)
+emitting = false
+amount = 12
+sub_emitter = NodePath(".")
+texture = ExtResource("5_nlild")
+lifetime = 1.2
+fixed_fps = 1000
+collision_base_size = 128.0
+process_material = SubResource("ParticleProcessMaterial_q6spo")
+
 [node name="staff" type="AnimatedSprite2D" parent="." unique_id=742466171]
 texture_filter = 1
-position = Vector2(30.500004, 3.5)
-scale = Vector2(1.3593751, 1.484375)
+position = Vector2(0, 1.0000005)
+scale = Vector2(1.7500001, 1.5156251)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
 animation = &"staff animation"
 autoplay = "staff animation"
 frame = 2
 frame_progress = 0.7437028
+centered = false
+offset = Vector2(-15.605, -29.915)
