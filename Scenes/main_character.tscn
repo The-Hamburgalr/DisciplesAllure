@@ -19,7 +19,7 @@ animations = [{
 "speed": 20.0
 }]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_k8hhx"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ltdr"]
 size = Vector2(37, 98)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nlild"]
@@ -113,9 +113,10 @@ sprite_frames = SubResource("SpriteFrames_so1ba")
 animation = &"standing"
 frame_progress = 0.5273184
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1927103602]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633419603]
+texture_filter = 1
 position = Vector2(-3.5, -1)
-shape = SubResource("RectangleShape2D_k8hhx")
+shape = SubResource("RectangleShape2D_0ltdr")
 
 [node name="Jump" type="AudioStreamPlayer2D" parent="." unique_id=1212600558]
 stream = ExtResource("3_b8nu6")
