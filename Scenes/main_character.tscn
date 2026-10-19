@@ -102,7 +102,7 @@ turbulence_noise_speed_random = 4.0
 turbulence_influence_min = 0.060000002
 turbulence_influence_max = 0.20600002
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1697114970]
+[node name="MainPlayer" type="CharacterBody2D" unique_id=1697114970]
 script = ExtResource("1_k8hhx")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=979493311]
