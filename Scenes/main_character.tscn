@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://hvxl0s0dcbkn" path="res://Scripts/character.gd" id="1_k8hhx"]
 [ext_resource type="Texture2D" uid="uid://bbkm12wcyu3af" path="res://Images/Main Character Design.png" id="2_7t4b2"]
 [ext_resource type="AudioStream" uid="uid://bht33oxh4i5ha" path="res://Sounds/871706__cat-fox_alex__8-bit-fx_jump-3.wav" id="3_b8nu6"]
+[ext_resource type="Script" uid="uid://cnjjwipaxdrr6" path="res://Scenes/staff.gd" id="4_fsers"]
 [ext_resource type="Texture2D" uid="uid://daaxoxmpiw1jk" path="res://Images/Animation/Staff Animate.png" id="4_keg3j"]
 [ext_resource type="Texture2D" uid="uid://dvduiudojoel3" path="res://Images/particals/staff partical v2.png" id="5_q6spo"]
 [ext_resource type="Texture2D" uid="uid://bd86l4wj14kpk" path="res://Images/particals/white staff partical.png" id="6_fsers"]
@@ -87,6 +88,9 @@ animations = [{
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_07lxg"]
 particle_flag_disable_z = true
+angle_min = 1.0728835e-05
+angle_max = 132.90001
+direction = Vector3(1, -14.465, 0)
 gravity = Vector3(0, -150, 0)
 tangential_accel_min = -100.0
 tangential_accel_max = 9.579998
@@ -130,6 +134,7 @@ offset_left = 37.0
 offset_top = -23.999998
 offset_right = 77.0
 offset_bottom = 16.000002
+script = ExtResource("4_fsers")
 
 [node name="staff" type="AnimatedSprite2D" parent="Control" unique_id=742466171]
 texture_filter = 1
@@ -144,7 +149,7 @@ centered = false
 offset = Vector2(-15.605, -29.915)
 
 [node name="GPUParticles2D" type="GPUParticles2D" parent="Control" unique_id=1019582008]
-position = Vector2(-4, -4)
+position = Vector2(-5, -4)
 rotation = 1.4989015
 texture = ExtResource("5_q6spo")
 process_material = SubResource("ParticleProcessMaterial_07lxg")
