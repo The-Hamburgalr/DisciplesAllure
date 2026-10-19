@@ -10,9 +10,9 @@
 
 [node name="MeshInstance2D" type="MeshInstance2D" parent="." unique_id=1938354305]
 texture_filter = 1
-position = Vector2(576.9344, 324.9754)
+position = Vector2(576.9343, 325.70743)
 rotation = 3.1415927
-scale = Vector2(-1152.8987, 649.0491)
+scale = Vector2(-1152.8987, 650.5131)
 mesh = SubResource("QuadMesh_so1ba")
 texture = ExtResource("1_1ehe0")
 

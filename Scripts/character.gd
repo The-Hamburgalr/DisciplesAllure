@@ -4,8 +4,9 @@ extends CharacterBody2D
 const SPEED = 300.0
 const JUMP_VELOCITY = -850.0
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
-@onready var staff: AnimatedSprite2D = $Control/staff
-
+@onready var staff: AnimatedSprite2D = $staff
+@onready var gpu_particles_2d_3: GPUParticles2D = $staff/GPUParticles2D3
+@onready var gpu_particles_2d: GPUParticles2D = $staff/GPUParticles2D
 @onready var jump: AudioStreamPlayer2D = $Jump
 
 
@@ -49,4 +50,22 @@ func _physics_process(delta: float) -> void:
 		
 	elif direction == -1.0:
 		animated_sprite_2d.flip_h = true
+		
+	if direction == 1.0:
+		staff.rotation_degrees =0
+		staff.flip_v = false
+		gpu_particles_2d.rotation_degrees = 0
+		#gpu_particles_2d.flip_v = false
+		gpu_particles_2d_3.rotation_degrees = 0
+		#gpu_particles_2d_3.flip_v = false
+		
+		
+	elif direction == -1.0:
+		staff.rotation_degrees =180
+		staff.flip_v = true
+		gpu_particles_2d.rotation_degrees = 180
+		
+		#gpu_particles_2d.flip_v = true
+		gpu_particles_2d_3.rotation_degrees = 180
+		#gpu_particles_2d_3.flip_v = true
 		
