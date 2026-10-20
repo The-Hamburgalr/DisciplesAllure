@@ -10,6 +10,8 @@ const JUMP_VELOCITY = -850.0
 @onready var jump: AudioStreamPlayer2D = $Jump
 
 
+
+
 #exits the game to the main menu
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed('exit'):
@@ -58,13 +60,16 @@ func _physics_process(delta: float) -> void:
 		#gpu_particles_2d.flip_v = false
 		gpu_particles_2d_3.rotation_degrees = 0
 		#gpu_particles_2d_3.flip_v = false
-		
+		gpu_particles_2d.position.y = -19
+		gpu_particles_2d_3.position.y = -19
+	
 		
 	elif direction == -1.0:
 		staff.rotation_degrees =180
 		staff.flip_v = true
 		gpu_particles_2d.rotation_degrees = 180
-		
+		gpu_particles_2d.position.y = 19
+		gpu_particles_2d_3.position.y = 19
 		#gpu_particles_2d.flip_v = true
 		gpu_particles_2d_3.rotation_degrees = 180
 		#gpu_particles_2d_3.flip_v = true
