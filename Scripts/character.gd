@@ -24,8 +24,8 @@ func _physics_process(delta: float) -> void:
 		velocity += get_gravity() * delta
 		#animated_sprite_2d.animation = 'jumping' replace with jumping animation
 		
-	if velocity.x > 1 or velocity.x > -1:
-		print('walking animation')
+	if velocity.x > 0 or velocity.x <0:
+		animated_sprite_2d.animation = 'Walking'
 		#replace will added running animation
 		#animated_sprite_2d.animation = 'running'
 	else:
