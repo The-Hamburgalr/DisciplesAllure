@@ -1,61 +1,9 @@
-[gd_scene format=3 uid="uid://b5lxqgcvv3iml"]
+[gd_scene format=3 uid="uid://b7q3pu6tml18y"]
 
-[ext_resource type="Script" uid="uid://0xrqet02prm6" path="res://Scripts/hud.gd" id="1_fccik"]
-[ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="2_bjfho"]
-
-[node name="Hud" type="Control" unique_id=1025926437]
+[node name="Hud" type="Control" unique_id=375055973]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-script = ExtResource("1_fccik")
-metadata/_edit_use_anchors_ = true
-
-[node name="health" type="ProgressBar" parent="." unique_id=1612024865]
-layout_mode = 0
-offset_left = 846.0
-offset_top = 580.0
-offset_right = 1104.0
-offset_bottom = 607.0
-theme_override_fonts/font = ExtResource("2_bjfho")
-value = 100.0
-exp_edit = true
-rounded = true
-metadata/_edit_use_anchors_ = true
-
-[node name="Label" type="Label" parent="." unique_id=585538548]
-layout_mode = 0
-offset_left = 903.0
-offset_top = 556.0
-offset_right = 1052.0
-offset_bottom = 579.0
-theme_override_fonts/font = ExtResource("2_bjfho")
-text = "Health"
-horizontal_alignment = 1
-vertical_alignment = 2
-metadata/_edit_use_anchors_ = true
-
-[node name="mana" type="ProgressBar" parent="." unique_id=1316211910]
-layout_mode = 0
-offset_left = 24.0
-offset_top = 580.0
-offset_right = 282.0
-offset_bottom = 607.0
-theme_override_fonts/font = ExtResource("2_bjfho")
-step = 25.0
-value = 100.0
-exp_edit = true
-rounded = true
-metadata/_edit_use_anchors_ = true
-
-[node name="Label2" type="Label" parent="." unique_id=1533445869]
-layout_mode = 0
-offset_left = 81.0
-offset_top = 556.0
-offset_right = 230.0
-offset_bottom = 579.0
-theme_override_fonts/font = ExtResource("2_bjfho")
-text = "Mana"
-horizontal_alignment = 1
-vertical_alignment = 2
-metadata/_edit_use_anchors_ = true
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
