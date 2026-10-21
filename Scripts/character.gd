@@ -8,18 +8,22 @@ const JUMP_VELOCITY = -850.0
 @onready var gpu_particles_2d_3: GPUParticles2D = $staff/GPUParticles2D3
 @onready var gpu_particles_2d: GPUParticles2D = $staff/GPUParticles2D
 @onready var jump: AudioStreamPlayer2D = $Jump
+@export var health = 100
+@export var mana = 90
+var damage
 
 
 
-
-
-
+func _damage(damage: float) -> void:
+	health -= damage
 
 #exits the game to the main menu
 func _process(_delta: float) -> void:
-	
+	if Input.is_action_just_pressed("hurt (remove later)"):
+		damage = 14
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/main_menu.tscn")
+
 
 
 func _physics_process(delta: float) -> void:

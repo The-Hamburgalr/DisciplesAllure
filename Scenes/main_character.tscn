@@ -163,6 +163,10 @@ turbulence_noise_speed_random = 4.0
 turbulence_influence_min = 0.060000002
 turbulence_influence_max = 0.20600002
 
+[sub_resource type="GDScript" id="GDScript_fsers"]
+script/source = "extends CanvasLayer
+"
+
 [node name="MainPlayer" type="CharacterBody2D" unique_id=1697114970]
 script = ExtResource("1_k8hhx")
 
@@ -218,3 +222,6 @@ skew = -0.020672202
 amount = 10
 texture = ExtResource("5_q6spo")
 process_material = SubResource("ParticleProcessMaterial_07lxg")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=781385392]
+script = SubResource("GDScript_fsers")
