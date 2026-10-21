@@ -1,5 +1,5 @@
 extends Node2D
-@onready var nate_dev_scene: Node2D = $"NateDevScene"
+@onready var nate_dev_scene: Node2D = $"."
 
 
 # Called when the node enters the scene tree for the first time.
@@ -10,13 +10,13 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
-
+#checks
 func _setup_level() -> void:
 	# connect Enemies
-	var Enemies = $nate_dev_scene.get_node_or_null("Enemies")
+	var Enemies = $NateDevScene.get_node_or_null("Enemies")
 	if Enemies:
 		for EnemyMario in Enemies.get_children():
-			EnemyMario.play_died.connect(_on_player_died)
+			EnemyMario.player_died.connect(_on_player_died)
 
 
 
@@ -28,5 +28,5 @@ func _setup_level() -> void:
 #SIGNAL HANDLERS
 #---------------
 func _on_player_died(body):
-	print(body)
+	body.die()
 	print("Player killed")

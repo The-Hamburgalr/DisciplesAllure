@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-
+var alive = true
 const SPEED = 300.0
 const JUMP_VELOCITY = -850.0
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
@@ -13,9 +13,9 @@ const JUMP_VELOCITY = -850.0
 var damage
 
 
-
 func _damage(damage: float) -> void:
 	health -= damage
+
 
 #exits the game to the main menu
 func _process(_delta: float) -> void:
@@ -23,11 +23,14 @@ func _process(_delta: float) -> void:
 		damage = 14
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/main_menu.tscn")
+	
 
 
 
 func _physics_process(delta: float) -> void:
-	
+	#stops evering when player dies
+	if !alive:
+		return
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
@@ -82,4 +85,13 @@ func _physics_process(delta: float) -> void:
 		#gpu_particles_2d.flip_v = true
 		gpu_particles_2d_3.rotation_degrees = 180
 		#gpu_particles_2d_3.flip_v = true
+	
 		
+		
+		
+		
+		
+		
+func die() -> void:
+	animated_sprite_2d.animation = "dying"
+	alive = false
