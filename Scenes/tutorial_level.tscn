@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cr52eh3l63kve" path="res://Scenes/main_character.tscn" id="2_k8hhx"]
 [ext_resource type="Texture2D" uid="uid://80mm23mxf0em" path="res://Images/tilemap/dirt.png" id="2_o8ev7"]
+[ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/hud.tscn" id="3_k8hhx"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_o8ev7"]
 
@@ -284,3 +285,6 @@ tile_map_data = PackedByteArray("AAAAACYAAgAPABoAAAAAACcAAgAOABcAAAAAACgAAgAOABg
 tile_set = SubResource("TileSet_jmr45")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=733011732]
+follow_viewport_enabled = true
+
+[node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("3_k8hhx")]
