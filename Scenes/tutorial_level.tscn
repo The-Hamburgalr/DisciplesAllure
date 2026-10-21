@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://daskpnucj5mp2"]
 
 [ext_resource type="PackedScene" uid="uid://cr52eh3l63kve" path="res://Scenes/main_character.tscn" id="2_k8hhx"]
-[ext_resource type="Texture2D" uid="uid://80mm23mxf0em" path="res://Images/tilemap/dirt.png" id="2_o8ev7"]
+[ext_resource type="Texture2D" uid="uid://80mm23mxf0em" path="res://Images/tilemap/Dirt.png" id="2_o8ev7"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_o8ev7"]
 

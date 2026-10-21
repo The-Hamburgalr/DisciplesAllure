@@ -12,13 +12,18 @@ const JUMP_VELOCITY = -850.0
 
 
 
+
+
+
 #exits the game to the main menu
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
+	
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/main_menu.tscn")
 
 
 func _physics_process(delta: float) -> void:
+	
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
