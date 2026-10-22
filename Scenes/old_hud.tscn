@@ -1,14 +1,29 @@
-[gd_scene format=3 uid="uid://b5lxqgcvv3iml"]
+[gd_scene format=3 uid="uid://co3kiwoj5a4pw"]
 
-[ext_resource type="Script" uid="uid://0xrqet02prm6" path="res://Scripts/hud.gd" id="1_fccik"]
 [ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="2_bjfho"]
+
+[sub_resource type="GDScript" id="GDScript_04sr6"]
+resource_name = "hud"
+script/source = "extends Control
+
+#@export var health: ProgressBar = 
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
 
 [node name="Hud" type="Control" unique_id=1025926437]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-script = ExtResource("1_fccik")
+script = SubResource("GDScript_04sr6")
 metadata/_edit_use_anchors_ = true
 
 [node name="health" type="ProgressBar" parent="." unique_id=1612024865]
