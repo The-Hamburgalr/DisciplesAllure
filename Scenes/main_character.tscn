@@ -175,6 +175,7 @@ script = ExtResource("1_k8hhx")
 script = ExtResource("2_024ki")
 
 [node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
+visible = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=979493311]
 texture_filter = 1
