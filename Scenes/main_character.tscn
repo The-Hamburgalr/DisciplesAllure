@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://daaxoxmpiw1jk" path="res://Images/Animation/Staff Animate.png" id="4_keg3j"]
 [ext_resource type="Texture2D" uid="uid://dvduiudojoel3" path="res://Images/particals/staff partical v2.png" id="5_q6spo"]
 [ext_resource type="Texture2D" uid="uid://bd86l4wj14kpk" path="res://Images/particals/white staff partical.png" id="6_fsers"]
-[ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/old_hud.tscn" id="8_1fj1i"]
+[ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/hud.tscn" id="8_1fj1i"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5av31"]
 atlas = ExtResource("2_fsers")
