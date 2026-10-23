@@ -82,7 +82,11 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ltdr"]
-size = Vector2(37, 98)
+size = Vector2(54, 98)
+
+[sub_resource type="GDScript" id="GDScript_fsers"]
+script/source = "extends CanvasLayer
+"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nlild"]
 atlas = ExtResource("4_keg3j")
@@ -164,9 +168,11 @@ turbulence_noise_speed_random = 4.0
 turbulence_influence_min = 0.060000002
 turbulence_influence_max = 0.20600002
 
-[sub_resource type="GDScript" id="GDScript_fsers"]
-script/source = "extends CanvasLayer
-"
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_71vtc"]
+size = Vector2(5, 69)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_71vtc"]
+radius = 11.368538
 
 [node name="MainPlayer" type="CharacterBody2D" unique_id=1697114970]
 script = ExtResource("1_k8hhx")
@@ -182,7 +188,7 @@ frame_progress = 0.8093524
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633419603]
 texture_filter = 1
-position = Vector2(-3.5, -1)
+position = Vector2(-2, -1)
 shape = SubResource("RectangleShape2D_0ltdr")
 
 [node name="Jump" type="AudioStreamPlayer2D" parent="." unique_id=1212600558]
@@ -195,19 +201,29 @@ drag_horizontal_enabled = true
 drag_left_margin = 0.1
 drag_right_margin = 0.1
 
-[node name="staff" type="AnimatedSprite2D" parent="." unique_id=742466171]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=781385392]
+follow_viewport_enabled = true
+script = SubResource("GDScript_fsers")
+
+[node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
+
+[node name="Staff" type="Node2D" parent="." unique_id=161292038]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="Staff" unique_id=199905957]
+
+[node name="staffAnimation" type="AnimatedSprite2D" parent="Staff/CharacterBody2D" unique_id=742466171]
 texture_filter = 1
 position = Vector2(0, 1.0000019)
 scale = Vector2(1.7500001, 1.5156251)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
 animation = &"staff animation"
 autoplay = "staff animation"
-frame = 2
-frame_progress = 0.7437028
+frame = 1
+frame_progress = 0.40994704
 centered = false
 offset = Vector2(-15.605, -29.915)
 
-[node name="GPUParticles2D3" type="GPUParticles2D" parent="staff" unique_id=334496115]
+[node name="GPUParticles2D3" type="GPUParticles2D" parent="Staff/CharacterBody2D/staffAnimation" unique_id=334496115]
 position = Vector2(19, -19)
 scale = Vector2(0.65936816, 0.57191956)
 skew = -0.020672202
@@ -215,7 +231,7 @@ amount = 10
 texture = ExtResource("6_fsers")
 process_material = SubResource("ParticleProcessMaterial_07lxg")
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="staff" unique_id=1019582008]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="Staff/CharacterBody2D/staffAnimation" unique_id=1019582008]
 position = Vector2(18.285713, -19.13402)
 rotation = 1.5085034
 scale = Vector2(0.65936816, 0.57191956)
@@ -224,8 +240,11 @@ amount = 10
 texture = ExtResource("5_q6spo")
 process_material = SubResource("ParticleProcessMaterial_07lxg")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=781385392]
-follow_viewport_enabled = true
-script = SubResource("GDScript_fsers")
+[node name="bodyStaff" type="CollisionShape2D" parent="Staff/CharacterBody2D" unique_id=1085517145]
+position = Vector2(37.5, 14.5)
+shape = SubResource("RectangleShape2D_71vtc")
 
-[node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
+[node name="crystalBallStaff" type="CollisionShape2D" parent="Staff/CharacterBody2D" unique_id=1426451972]
+position = Vector2(38, -26.000002)
+scale = Vector2(0.48679984, 0.47318804)
+shape = SubResource("CircleShape2D_71vtc")
