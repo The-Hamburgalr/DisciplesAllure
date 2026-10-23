@@ -178,7 +178,7 @@ scale = Vector2(1.53125, 1.515625)
 sprite_frames = SubResource("SpriteFrames_so1ba")
 animation = &"Walking"
 autoplay = "standing"
-frame_progress = 0.8093524
+frame_progress = 0.81104326
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633419603]
 texture_filter = 1
@@ -202,8 +202,7 @@ scale = Vector2(1.7500001, 1.5156251)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
 animation = &"staff animation"
 autoplay = "staff animation"
-frame = 2
-frame_progress = 0.7437028
+frame_progress = 0.43832985
 centered = false
 offset = Vector2(-15.605, -29.915)
 

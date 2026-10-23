@@ -16,21 +16,17 @@ var player_mana = 100
 func _ready() -> void:
 	pass
 
-var damage = 14
 
 
-func _damage(damage: int):
-	player_health = player_health - damage
-	health.value = player_health
+
+
 	
 
 
 
 #exits the game to the main menu
 func _process(_delta: float) -> void:
-	if Input.is_action_just_pressed("hurt (remove later)"):
-		damage = 14
-		_damage(damage)
+	
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/main_menu.tscn")
 	
@@ -77,6 +73,7 @@ func _physics_process(delta: float) -> void:
 		animated_sprite_2d.flip_h = true
 		
 	if direction == 1.0:
+		staff.position.y = 1.0
 		staff.rotation_degrees =0
 		staff.flip_v = false
 		gpu_particles_2d.rotation_degrees = 0
@@ -90,6 +87,7 @@ func _physics_process(delta: float) -> void:
 	elif direction == -1.0:
 		staff.rotation_degrees =180
 		staff.flip_v = true
+		staff.position.y = 7
 		gpu_particles_2d.rotation_degrees = 180
 		gpu_particles_2d.position.y = 19
 		gpu_particles_2d_3.position.y = 19
@@ -105,6 +103,3 @@ func _physics_process(delta: float) -> void:
 		
 		
 		
-func die() -> void:
-	animated_sprite_2d.animation = "dying"
-	alive = false
