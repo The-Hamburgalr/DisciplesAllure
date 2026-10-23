@@ -7,7 +7,11 @@
 [ext_resource type="Texture2D" uid="uid://daaxoxmpiw1jk" path="res://Images/Animation/Staff Animate.png" id="4_keg3j"]
 [ext_resource type="Texture2D" uid="uid://dvduiudojoel3" path="res://Images/particals/staff partical v2.png" id="5_q6spo"]
 [ext_resource type="Texture2D" uid="uid://bd86l4wj14kpk" path="res://Images/particals/white staff partical.png" id="6_fsers"]
-[ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/hud.tscn" id="8_1fj1i"]
+[ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/old_hud.tscn" id="8_1fj1i"]
+
+[sub_resource type="GDScript" id="GDScript_fsers"]
+script/source = "extends CanvasLayer
+"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5av31"]
 atlas = ExtResource("2_fsers")
@@ -83,10 +87,6 @@ animations = [{
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ltdr"]
 size = Vector2(37, 98)
-
-[sub_resource type="GDScript" id="GDScript_fsers"]
-script/source = "extends CanvasLayer
-"
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nlild"]
 atlas = ExtResource("4_keg3j")
@@ -174,6 +174,13 @@ size = Vector2(8, 78)
 [node name="MainPlayer" type="CharacterBody2D" unique_id=1697114970]
 script = ExtResource("1_k8hhx")
 
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=781385392]
+follow_viewport_enabled = true
+follow_viewport_scale = 1000.0
+script = SubResource("GDScript_fsers")
+
+[node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
+
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=979493311]
 texture_filter = 1
 position = Vector2(5.9604645e-07, -0.50000167)
@@ -197,13 +204,6 @@ position_smoothing_enabled = true
 drag_horizontal_enabled = true
 drag_left_margin = 0.1
 drag_right_margin = 0.1
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=781385392]
-follow_viewport_enabled = true
-follow_viewport_scale = 1000.0
-script = SubResource("GDScript_fsers")
-
-[node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=888298471]
 
