@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cpurlx3vdgn6h"]
+
+[ext_resource type="Script" uid="uid://c4rcttkxuecbk" path="res://Scripts/you_died.gd" id="1_gp3gk"]
+
+[node name="Node2D" type="Node2D" unique_id=2142111880]
+
+[node name="Control" type="Control" parent="." unique_id=529064040]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_gp3gk")
+
+[node name="go to main menu" type="Button" parent="Control" unique_id=1607838072]
+layout_mode = 0
+offset_left = 532.0
+offset_top = 351.0
+offset_right = 628.0
+offset_bottom = 382.0
+text = "Main Menu"
+
+[node name="Label" type="Label" parent="." unique_id=109456448]
+offset_left = 551.0
+offset_top = 245.0
+offset_right = 619.0
+offset_bottom = 268.0
+text = "You died"
+
+[connection signal="pressed" from="Control/go to main menu" to="Control" method="_on_go_to_main_menu_pressed"]
