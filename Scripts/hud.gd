@@ -3,7 +3,7 @@ extends Control
 @onready var health: ProgressBar = $health
 @onready var mana: ProgressBar = $mana
 var damage = 14
-
+var alive = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -11,6 +11,8 @@ func _ready() -> void:
 	mana.value = 0.0
 
 func _damage(damage: int):
+	if health.value <= 0:
+		alive = false
 	health.value = health.value - damage
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
