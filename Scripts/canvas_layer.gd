@@ -1,4 +1,6 @@
 extends CanvasLayer
+#@onready var main_player: CharacterBody2D = $".."
+#@onready var canvas_layer: CanvasLayer = $"."
 
 
 # Called when the node enters the scene tree for the first time.

@@ -10,8 +10,6 @@ var player_mana = 100
 @onready var gpu_particles_2d_3: GPUParticles2D = $CharacterBody2D/staff/GPUParticles2D3
 @onready var gpu_particles_2d: GPUParticles2D = $CharacterBody2D/staff/GPUParticles2D
 @onready var jump: AudioStreamPlayer2D = $Jump
-@onready var health: ProgressBar = $health
-@onready var mana: ProgressBar = $mana
 
 func _ready() -> void:
 	pass

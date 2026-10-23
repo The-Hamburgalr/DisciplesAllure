@@ -172,8 +172,6 @@ size = Vector2(8, 78)
 script = ExtResource("1_k8hhx")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=781385392]
-follow_viewport_enabled = true
-follow_viewport_scale = 1000.0
 script = ExtResource("2_024ki")
 
 [node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
