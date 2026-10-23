@@ -1,8 +1,7 @@
 [gd_scene format=4 uid="uid://daskpnucj5mp2"]
 
 [ext_resource type="PackedScene" uid="uid://cr52eh3l63kve" path="res://Scenes/main_character.tscn" id="2_k8hhx"]
-[ext_resource type="Texture2D" uid="uid://80mm23mxf0em" path="res://Images/tilemap/Dirt.png" id="2_o8ev7"]
-[ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/hud.tscn" id="3_k8hhx"]
+[ext_resource type="Texture2D" uid="uid://80mm23mxf0em" path="res://Images/tilemap/dirt.png" id="2_o8ev7"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_o8ev7"]
 
@@ -278,11 +277,6 @@ metadata/_edit_horizontal_guides_ = [-14810.0, 514.0]
 [node name="CharacterBody2D" parent="." unique_id=1697114970 instance=ExtResource("2_k8hhx")]
 position = Vector2(69, 558)
 disable_mode = 2
-
-[node name="CanvasLayer2" type="CanvasLayer" parent="CharacterBody2D" unique_id=733011732]
-follow_viewport_enabled = true
-
-[node name="Hud" parent="CharacterBody2D/CanvasLayer2" unique_id=1025926437 instance=ExtResource("3_k8hhx")]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1079297258]
 texture_filter = 1
