@@ -12,13 +12,14 @@ func _ready() -> void:
 	health.value = 100.0
 	mana.value = 0.0
 	hud.show()
+	print('your mom.com')
 
 func _damage(damage: int):
 	health.value = health.value - damage
+	print(damage)
 	print(health.value)
-	if health.value <= 0:
+	if health.value <= 0.0:
 		die()
-	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
