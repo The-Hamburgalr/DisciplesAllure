@@ -59,7 +59,6 @@ offset_bottom = 607.0
 theme_override_fonts/font = ExtResource("2_bjfho")
 value = 100.0
 exp_edit = true
-rounded = true
 
 [node name="Label2" type="Label" parent="." unique_id=1533445869]
 layout_mode = 1

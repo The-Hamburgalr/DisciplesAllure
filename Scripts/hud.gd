@@ -12,9 +12,11 @@ func _ready() -> void:
 	health.value = 100
 	mana.value = 0
 	hud.show()
+	health.value = 100
 
 func _damage(damage: int):
 	health.value = health.value - damage
+	print(health.value)
 	if health.value <= 0:
 		die()
 	
