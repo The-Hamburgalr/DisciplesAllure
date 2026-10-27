@@ -20,7 +20,6 @@ config/icon="uid://cycnaukoh4wv7"
 [autoload]
 
 DebugMenu="*uid://cggqb75a8w8r"
-OldHud="*uid://b5lxqgcvv3iml"
 
 [display]
 
