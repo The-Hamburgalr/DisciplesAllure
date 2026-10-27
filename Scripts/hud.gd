@@ -13,7 +13,8 @@ func _ready() -> void:
 	mana.value = 0.0
 	hud.show()
 	print('your mom.com')
-
+	print("HUD created at: ", get_path())
+	
 func _damage(damage: int):
 	health.value = health.value - damage
 	print(damage)
