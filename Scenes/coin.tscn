@@ -69,13 +69,14 @@ animations = [{
 [sub_resource type="CircleShape2D" id="CircleShape2D_07lxg"]
 radius = 8.0
 
-[node name="StaticBody2D" type="StaticBody2D" unique_id=1196702076]
+[node name="coin" type="StaticBody2D" unique_id=1196702076]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1336695363]
 texture_filter = 1
-position = Vector2(5, 3)
+position = Vector2(4, 3)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
-frame_progress = 0.5934641
+frame_progress = 0.06869363
+offset = Vector2(0.495, 0)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=576923815]
 shape = SubResource("CircleShape2D_07lxg")
