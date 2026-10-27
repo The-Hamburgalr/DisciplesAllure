@@ -3,16 +3,15 @@ extends Control
 
 @onready var health: ProgressBar = $health
 @onready var mana: ProgressBar = $mana
-var damage = 14
+var damage = 14.0
 var alive = true
 @onready var hud: Control = $"."
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	health.value = 100
-	mana.value = 0
+	health.value = 100.0
+	mana.value = 0.0
 	hud.show()
-	health.value = 100
 
 func _damage(damage: int):
 	health.value = health.value - damage
