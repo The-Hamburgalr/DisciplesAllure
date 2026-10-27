@@ -32,3 +32,4 @@ func die() -> void:
 	alive = false
 	hud.hide()
 	get_tree().change_scene_to_file("res://Scenes/you died menu.tscn")
+	health.value = 100.0
