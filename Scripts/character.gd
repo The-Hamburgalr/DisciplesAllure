@@ -92,12 +92,3 @@ func _physics_process(delta: float) -> void:
 		#gpu_particles_2d.flip_v = true
 		gpu_particles_2d_3.rotation_degrees = 180
 		#gpu_particles_2d_3.flip_v = true
-		
-		
-	
-		
-		
-		
-		
-		
-		

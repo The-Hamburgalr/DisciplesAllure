@@ -7,6 +7,7 @@ var damage = 14.0
 var alive = true
 @onready var hud: Control = $"."
 
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	health.value = 100.0
