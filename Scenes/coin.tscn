@@ -64,7 +64,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"default",
-"speed": 5.0
+"speed": 5.5
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_07lxg"]
@@ -77,7 +77,7 @@ script = ExtResource("1_jgi06")
 texture_filter = 1
 position = Vector2(4, 2)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
-frame_progress = 0.5263483
+frame_progress = 0.19938621
 offset = Vector2(0.495, 0)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1037113729]
