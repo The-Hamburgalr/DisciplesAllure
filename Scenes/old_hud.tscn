@@ -2,15 +2,17 @@
 
 [ext_resource type="Script" uid="uid://bkrodvyx2g3ck" path="res://Scripts/hud.gd" id="1_fccik"]
 [ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="2_bjfho"]
+[ext_resource type="Texture2D" uid="uid://ckwgaoef3qam0" path="res://Images/Fuhosen Coin.png" id="3_ch7nv"]
 
 [node name="Hud" type="Control" unique_id=1025926437]
-visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_fccik")
 metadata/_edit_use_anchors_ = true
+metadata/_edit_vertical_guides_ = [31.0]
+metadata/_edit_horizontal_guides_ = [55.0, 75.0]
 
 [node name="mana" type="ProgressBar" parent="." unique_id=1316211910]
 layout_mode = 1
@@ -75,3 +77,18 @@ theme_override_fonts/font = ExtResource("2_bjfho")
 text = "Mana"
 horizontal_alignment = 1
 vertical_alignment = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=268978837]
+texture_filter = 1
+position = Vector2(53, 96)
+scale = Vector2(2.85, 2.7833328)
+texture = ExtResource("3_ch7nv")
+
+[node name="coin counter" type="Label" parent="." unique_id=1869823618]
+layout_mode = 0
+offset_left = 78.0
+offset_top = 89.0
+offset_right = 286.0
+offset_bottom = 112.0
+theme_override_fonts/font = ExtResource("2_bjfho")
+text = "0"
