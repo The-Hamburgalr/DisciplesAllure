@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b640ceeocy74x"]
 
 [ext_resource type="Texture2D" uid="uid://d2dmdpgv8w88c" path="res://Images/Animation/Fuhosen Coin.png" id="1_2qo34"]
+[ext_resource type="Script" uid="uid://c0x073k46d6xf" path="res://Scripts/coin.gd" id="1_jgi06"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jgi06"]
 atlas = ExtResource("1_2qo34")
@@ -70,14 +71,23 @@ animations = [{
 radius = 8.0
 
 [node name="coin" type="StaticBody2D" unique_id=1196702076]
+script = ExtResource("1_jgi06")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1336695363]
 texture_filter = 1
 position = Vector2(4, 2)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
-frame_progress = 0.1723879
+frame_progress = 0.5263483
 offset = Vector2(0.495, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=576923815]
+[node name="Area2D" type="Area2D" parent="." unique_id=1037113729]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=576923815]
 texture_filter = 1
 shape = SubResource("CircleShape2D_07lxg")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=820469439]
+texture_filter = 1
+shape = SubResource("CircleShape2D_07lxg")
+
+[connection signal="body_shape_entered" from="Area2D" to="." method="_on_area_2d_body_shape_entered"]
