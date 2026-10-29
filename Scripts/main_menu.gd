@@ -1,10 +1,11 @@
 extends Control
 
+@onready var pause_menu: Control = $CanvasLayer/PauseMenu
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$".".grab_focus()
-	
+	pause_menu.visible = false
 
 
 
@@ -12,7 +13,8 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if Input.is_action_just_pressed("exit"):
 		get_tree().quit()
-	
+	if Input.is_action_just_pressed("ui_cancel"):
+		toggle_pause()
 
 
 
@@ -29,4 +31,9 @@ func _on_options_pressed() -> void:
 
 func _on_quit_pressed() -> void:
 	get_tree().quit()
+
+func toggle_pause():
+	get_tree().paused = !get_tree().paused
+	pause_menu.visible = get_tree().paused
+	
 	

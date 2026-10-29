@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c2y52gbki2r8p" path="res://Scripts/nate_dev_scene.gd" id="1_63auu"]
 [ext_resource type="PackedScene" uid="uid://cr52eh3l63kve" path="res://Scenes/main_character.tscn" id="1_l1yre"]
 [ext_resource type="PackedScene" uid="uid://dn8320jldxhi5" path="res://Scenes/mario.tscn" id="2_54okl"]
+[ext_resource type="PackedScene" uid="uid://budmutp62tit3" path="res://Scenes/pause_menu.tscn" id="4_arpap"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_71vtc"]
 size = Vector2(1153, 20)
@@ -26,3 +27,7 @@ position = Vector2(69, 558)
 
 [node name="EnemyMario" parent="NateDevScene/Enemies" unique_id=1024403850 instance=ExtResource("2_54okl")]
 position = Vector2(637, 367)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=612342808]
+
+[node name="PauseMenu" parent="CanvasLayer" unique_id=240531925 instance=ExtResource("4_arpap")]
