@@ -68,7 +68,7 @@ animations = [{
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_07lxg"]
-radius = 8.0
+radius = 0.01
 
 [node name="coin" type="StaticBody2D" unique_id=1196702076]
 script = ExtResource("1_jgi06")
@@ -77,12 +77,14 @@ script = ExtResource("1_jgi06")
 texture_filter = 1
 position = Vector2(4, 2)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
+autoplay = "default"
 frame_progress = 0.19938621
 offset = Vector2(0.495, 0)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1037113729]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=576923815]
+visible = false
 texture_filter = 1
 shape = SubResource("CircleShape2D_07lxg")
 

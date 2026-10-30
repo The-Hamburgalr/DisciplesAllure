@@ -1,11 +1,11 @@
-extends StaticBody2D
-var coin_ammount: int = 0
+extends StaticBody2D 
+@export var coin_ammount: int
 
 
 
 
 func coin_collected(coin_ammount: int):
-	coin_ammount + 1
+	coin_ammount += 1
 	print('coin_ammount ', coin_ammount)
 	
 func _process(delta: float) -> void:
