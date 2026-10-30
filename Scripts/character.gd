@@ -10,7 +10,7 @@ var player_mana = 100
 @onready var gpu_particles_2d_3: GPUParticles2D = $CharacterBody2D/staff/GPUParticles2D3
 @onready var gpu_particles_2d: GPUParticles2D = $CharacterBody2D/staff/GPUParticles2D
 @onready var jump: AudioStreamPlayer2D = $Jump
-
+@onready var camera_2d: Camera2D = $Camera2D
 func _ready() -> void:
 	pass
 
@@ -24,7 +24,10 @@ func _ready() -> void:
 
 #exits the game to the main menu
 func _process(_delta: float) -> void:
-	
+	if Input.is_action_just_pressed("look down"):
+		camera_2d.offset.y = 60
+	elif Input.is_action_just_released("look down"):
+		camera_2d.offset.y =-70
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/main_menu.tscn")
 	

@@ -297,7 +297,7 @@ scale = Vector2(1.53125, 1.515625)
 sprite_frames = SubResource("SpriteFrames_so1ba")
 animation = &"standing"
 autoplay = "standing"
-frame_progress = 0.704821
+frame_progress = 0.49543634
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633419603]
 texture_filter = 1
@@ -308,7 +308,8 @@ shape = SubResource("RectangleShape2D_0ltdr")
 stream = ExtResource("3_b8nu6")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2088831398]
-position = Vector2(0, -233)
+position = Vector2(0, -140)
+offset = Vector2(0, -60)
 position_smoothing_enabled = true
 drag_horizontal_enabled = true
 drag_left_margin = 0.1
@@ -323,7 +324,7 @@ scale = Vector2(1.7500001, 1.5156251)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
 animation = &"staff animation"
 autoplay = "staff animation"
-frame_progress = 0.52380127
+frame_progress = 0.6171448
 centered = false
 offset = Vector2(-15.605, -29.915)
 
