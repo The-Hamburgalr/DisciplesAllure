@@ -32,7 +32,7 @@ func _process(delta: float) -> void:
 		_damage(damage)
 	coin_counter.text = str(Coin.coin_ammount)
 	if Input.is_action_just_pressed("add coins(remove later)"):
-		print('coin_ammount, hud', Coin.coin_ammount)
+		print('coin_ammount, hud ', Coin.coin_ammount)
 		
 func die() -> void:
 	#animated_sprite_2d.animation = "dying" have play a dying animation
