@@ -5,7 +5,7 @@ extends Control
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$".".grab_focus()
-	pause_menu.visible = false
+	#pause_menu.visible = false
 
 
 
@@ -33,7 +33,8 @@ func _on_quit_pressed() -> void:
 	get_tree().quit()
 
 func toggle_pause():
-	get_tree().paused = !get_tree().paused
-	pause_menu.visible = get_tree().paused
+	pass #Im just trying to test coins
+	#get_tree().paused = !get_tree().paused
+	#pause_menu.visible = get_tree().paused
 	
 	
