@@ -52,6 +52,7 @@ grow_vertical = 2
 script = SubResource("GDScript_emv3i")
 
 [node name="AncenitCityWallpaper" type="Sprite2D" parent="." unique_id=254425970]
+texture_filter = 1
 position = Vector2(579, 323.00003)
 scale = Vector2(1.5521823, 1.5476242)
 texture = ExtResource("2_k0w1u")
