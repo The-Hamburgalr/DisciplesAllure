@@ -42,7 +42,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"default",
-"speed": 4.0
+"speed": 10.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ltdr"]
@@ -53,7 +53,7 @@ size = Vector2(166, 72)
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1618101785]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_0ltdr")
-frame_progress = 0.003216263
+frame_progress = 0.81460387
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1807959045]
 position = Vector2(73, -1)
