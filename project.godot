@@ -20,7 +20,7 @@ config/icon="uid://cycnaukoh4wv7"
 [autoload]
 
 DebugMenu="*uid://cggqb75a8w8r"
-Coin="*uid://c0x073k46d6xf"
+coin="*uid://c0x073k46d6xf"
 
 [display]
 
