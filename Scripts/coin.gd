@@ -1,12 +1,13 @@
 extends StaticBody2D 
-@export var coin_ammount: int
+@export var coin_ammount: int = 0
 
 
 
 
 func coin_collected(coin_ammount: int):
 	coin_ammount += 1
-	print('coin_ammount ', coin_ammount)
+	
+	
 	
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("add coins(remove later)"):

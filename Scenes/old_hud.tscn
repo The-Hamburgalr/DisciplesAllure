@@ -15,6 +15,7 @@ metadata/_edit_vertical_guides_ = [31.0]
 metadata/_edit_horizontal_guides_ = [55.0, 75.0]
 
 [node name="mana" type="ProgressBar" parent="." unique_id=1316211910]
+texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.175
@@ -32,6 +33,7 @@ exp_edit = true
 rounded = true
 
 [node name="Label" type="Label" parent="." unique_id=585538548]
+texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.175
@@ -48,6 +50,7 @@ horizontal_alignment = 1
 vertical_alignment = 2
 
 [node name="health" type="ProgressBar" parent="." unique_id=1612024865]
+texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.175
@@ -63,6 +66,7 @@ step = 0.0
 value = 100.0
 
 [node name="Label2" type="Label" parent="." unique_id=1533445869]
+texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.175
@@ -85,10 +89,11 @@ scale = Vector2(2.85, 2.7833328)
 texture = ExtResource("3_ch7nv")
 
 [node name="coin counter" type="Label" parent="." unique_id=1869823618]
+texture_filter = 1
 layout_mode = 0
 offset_left = 78.0
 offset_top = 89.0
 offset_right = 286.0
 offset_bottom = 112.0
 theme_override_fonts/font = ExtResource("2_bjfho")
-text = "0"
+text = "74893713748178310438910739473841738971209483714"
