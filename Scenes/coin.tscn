@@ -72,7 +72,6 @@ radius = 0.01
 
 [node name="coin" type="StaticBody2D" unique_id=1196702076]
 script = ExtResource("1_jgi06")
-coin_ammount = 19
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1336695363]
 texture_filter = 1
@@ -87,7 +86,6 @@ offset = Vector2(0.495, 0)
 scale = Vector2(2, 2)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=576923815]
-visible = false
 texture_filter = 1
 scale = Vector2(2, 2)
 shape = SubResource("CircleShape2D_07lxg")

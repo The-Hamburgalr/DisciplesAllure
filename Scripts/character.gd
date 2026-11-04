@@ -31,39 +31,39 @@ func _process(_delta: float) -> void:
 		camera_2d.offset.y =-70
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/pause_menu.tscn")
-	if Input.is_action_just_pressed("up"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("up"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("look down"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("look down"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("left"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("right"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("left"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("right"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("b button"):
-		konami += 1
-		print(konami)
-	if Input.is_action_just_pressed("jump"):
-		konami += 1
-		print(konami)
-	if konami == 10:
-		coin.coin_ammount = 10000000
-		print(coin.coin_ammount)
+	#if Input.is_action_just_pressed("up"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("up"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("look down"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("look down"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("left"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("right"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("left"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("right"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("b button"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("jump"):
+		#konami += 1
+		#print(konami)
+	#if konami == 10:
+		#Globals.coin_ammount = 10000000
+		
 
 
 
