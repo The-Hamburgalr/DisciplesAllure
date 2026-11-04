@@ -29,8 +29,11 @@ func _process(_delta: float) -> void:
 		camera_2d.offset.y = 60
 	elif Input.is_action_just_released("look down"):
 		camera_2d.offset.y =-70
+<<<<<<< HEAD
+=======
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/pause_menu.tscn")
+>>>>>>> f4abb3e552b21741225b9daad35b61982f897baf
 	#if Input.is_action_just_pressed("up"):
 		#konami += 1
 		#print(konami)
@@ -62,8 +65,13 @@ func _process(_delta: float) -> void:
 		#konami += 1
 		#print(konami)
 	#if konami == 10:
+<<<<<<< HEAD
+		#coin.coin_ammount = 10000000
+		#print(coin.coin_ammount)
+=======
 		#Globals.coin_ammount = 10000000
 		
+>>>>>>> f4abb3e552b21741225b9daad35b61982f897baf
 
 
 
