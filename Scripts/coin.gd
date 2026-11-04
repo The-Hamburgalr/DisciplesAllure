@@ -6,6 +6,7 @@ var coin_ammount: int = 0
 
 func coin_collected(coin_ammount: int):
 	coin_ammount += 1
+	print(coin_ammount)
 	
 	
 	
@@ -18,5 +19,6 @@ func _process(delta: float) -> void:
 	
 
 func _on_area_2d_body_shape_entered(body_rid: RID, body: Node2D, body_shape_index: int, local_shape_index: int) -> void:
-	coin_collected(coin_ammount)
-	print(body.name)
+	if body.name == "CharacterBody2D":
+		coin_collected(coin_ammount)
+		print(body.name)
