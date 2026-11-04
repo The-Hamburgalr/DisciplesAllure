@@ -1,6 +1,6 @@
 extends Control
 
-@onready var pause_menu: Control = $CanvasLayer/PauseMenu
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
