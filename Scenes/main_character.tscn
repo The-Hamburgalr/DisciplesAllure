@@ -295,9 +295,9 @@ texture_filter = 1
 position = Vector2(5.9604645e-07, -0.50000167)
 scale = Vector2(1.53125, 1.515625)
 sprite_frames = SubResource("SpriteFrames_so1ba")
-animation = &"standing"
+animation = &"Walking"
 autoplay = "standing"
-frame_progress = 0.49543634
+frame_progress = 0.9838657
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633419603]
 texture_filter = 1
