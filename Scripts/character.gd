@@ -5,6 +5,7 @@ const SPEED = 300.0
 const JUMP_VELOCITY = -850.0
 var player_health = 100
 var player_mana = 100
+var konami = 0
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var staff: AnimatedSprite2D = $CharacterBody2D/staff
 @onready var gpu_particles_2d_3: GPUParticles2D = $CharacterBody2D/staff/GPUParticles2D3
@@ -30,8 +31,39 @@ func _process(_delta: float) -> void:
 		camera_2d.offset.y =-70
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/pause_menu.tscn")
-	
-	
+	#if Input.is_action_just_pressed("up"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("up"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("look down"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("look down"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("left"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("right"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("left"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("right"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("b button"):
+		#konami += 1
+		#print(konami)
+	#if Input.is_action_just_pressed("jump"):
+		#konami += 1
+		#print(konami)
+	#if konami == 10:
+		#Globals.coin_ammount = 10000000
+		
 
 
 

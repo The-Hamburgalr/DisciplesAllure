@@ -7,7 +7,7 @@ var damage = 14.0
 var alive = true
 @onready var hud: Control = $"."
 @onready var coin_counter: Label = $"coin counter"
-var coin_ammount = coin.coin_ammount
+var coin_ammount = Globals.coin_ammount
 
 
 
@@ -27,7 +27,7 @@ func _damage(damage: int):
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	coin_ammount = coin.coin_ammount
+	coin_ammount = Globals.coin_ammount
 	if Input.is_action_just_pressed("hurt (remove later)"):
 		#damage = 14 will use when ai has different damage values
 		_damage(damage)
