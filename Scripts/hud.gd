@@ -14,14 +14,16 @@ var coin_ammount = Globals.coin_ammount
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	health.value = 100.0
+	Globals.health = 100.0
+	health.value = Globals.health
 	mana.value = 0.0
 	hud.show()
 	print('your mom.com')
 	print("HUD created at: ", get_path())
 	
 func _damage(damage: int):
-	health.value = health.value - damage
+	Globals.health -= damage
+	health.value = Globals.health
 	if health.value <= 0.0:
 		die()
 
@@ -33,6 +35,8 @@ func _process(delta: float) -> void:
 		_damage(damage)
 	coin_counter.text = str(coin_ammount)
 	if Input.is_action_just_pressed("add coins(remove later)"):
+		#coin_ammount += 1
+		#print(coin_ammount)
 		pass
 		
 func die() -> void:
@@ -40,6 +44,6 @@ func die() -> void:
 	alive = false
 	hud.hide()
 	get_tree().change_scene_to_file("res://Scenes/you died menu.tscn")
-	health.value = 100.0
+	Globals.health = 100.0
 
 		

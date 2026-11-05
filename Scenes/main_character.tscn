@@ -315,9 +315,9 @@ drag_horizontal_enabled = true
 drag_left_margin = 0.1
 drag_right_margin = 0.1
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=888298471]
+[node name="staff_body" type="CharacterBody2D" parent="." unique_id=888298471]
 
-[node name="staff" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=742466171]
+[node name="staff" type="AnimatedSprite2D" parent="staff_body" unique_id=742466171]
 texture_filter = 1
 position = Vector2(0, 1.0000019)
 scale = Vector2(1.7500001, 1.5156251)
@@ -328,7 +328,7 @@ frame_progress = 0.6171448
 centered = false
 offset = Vector2(-15.605, -29.915)
 
-[node name="GPUParticles2D3" type="GPUParticles2D" parent="CharacterBody2D/staff" unique_id=334496115]
+[node name="GPUParticles2D3" type="GPUParticles2D" parent="staff_body/staff" unique_id=334496115]
 position = Vector2(19, -19)
 scale = Vector2(0.65936816, 0.57191956)
 skew = -0.020672202
@@ -336,7 +336,7 @@ amount = 10
 texture = ExtResource("6_fsers")
 process_material = SubResource("ParticleProcessMaterial_07lxg")
 
-[node name="GPUParticles2D" type="GPUParticles2D" parent="CharacterBody2D/staff" unique_id=1019582008]
+[node name="GPUParticles2D" type="GPUParticles2D" parent="staff_body/staff" unique_id=1019582008]
 position = Vector2(18.285713, -19.13402)
 rotation = 1.5085034
 scale = Vector2(0.65936816, 0.57191956)
@@ -345,6 +345,6 @@ amount = 10
 texture = ExtResource("5_q6spo")
 process_material = SubResource("ParticleProcessMaterial_07lxg")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=595978598]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="staff_body" unique_id=595978598]
 position = Vector2(37, 10)
 shape = SubResource("RectangleShape2D_71vtc")

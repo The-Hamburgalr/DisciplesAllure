@@ -7,6 +7,7 @@
 [ext_resource type="Script" uid="uid://cwknxednd6eqh" path="res://Scenes/area_2d.gd" id="4_7t4b2"]
 [ext_resource type="PackedScene" uid="uid://b640ceeocy74x" path="res://Scenes/coin.tscn" id="5_b8nu6"]
 [ext_resource type="PackedScene" uid="uid://dfnevmihvid2v" path="res://Scenes/pausemenu.tscn" id="7_105ll"]
+[ext_resource type="PackedScene" uid="uid://daqrv10n0d8ww" path="res://Scenes/fireball.tscn" id="8_105ll"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3jdy6"]
 texture = ExtResource("1_addnb")
@@ -605,7 +606,7 @@ physics_layer_0/physics_material = SubResource("PhysicsMaterial_o8ev7")
 sources/2 = SubResource("TileSetAtlasSource_k8hhx")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_so1ba"]
-size = Vector2(357, 20)
+size = Vector2(357, 21)
 
 [node name="tutorial_level" type="Node2D" unique_id=231228710]
 metadata/_edit_horizontal_guides_ = [-14810.0, 514.0]
@@ -630,7 +631,7 @@ script = ExtResource("3_k8hhx")
 script = ExtResource("4_7t4b2")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=20115225]
-position = Vector2(44, 687)
+position = Vector2(44, 686.5)
 scale = Vector2(16.4, 1)
 shape = SubResource("RectangleShape2D_so1ba")
 
@@ -644,5 +645,7 @@ offset_left = 154.0
 offset_top = 288.0
 offset_right = 154.0
 offset_bottom = 288.0
+
+[node name="fireball" parent="." unique_id=703517184 instance=ExtResource("8_105ll")]
 
 [connection signal="body_shape_entered" from="Area2D" to="Area2D" method="_on_body_shape_entered"]

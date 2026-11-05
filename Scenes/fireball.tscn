@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://daqrv10n0d8ww"]
 
+[ext_resource type="Script" uid="uid://djy0vni1yw1em" path="res://Scripts/fireball.gd" id="1_0mxqg"]
 [ext_resource type="Texture2D" uid="uid://qclkd587gcow" path="res://Images/Animation/Fireball.png" id="1_xi7wk"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0mxqg"]
@@ -46,15 +47,19 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ltdr"]
-size = Vector2(166, 72)
+size = Vector2(98, 72)
 
-[node name="fireball" type="CharacterBody2D" unique_id=1464494513]
+[node name="fireball" type="Area2D" unique_id=703517184]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_0mxqg")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1618101785]
+[node name="fireball_sprite" type="AnimatedSprite2D" parent="." unique_id=1618101785]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_0ltdr")
 frame_progress = 0.81460387
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1807959045]
-position = Vector2(73, -1)
+position = Vector2(107, 0)
 shape = SubResource("RectangleShape2D_0ltdr")
+
+[connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]
