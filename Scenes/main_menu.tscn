@@ -3,14 +3,16 @@
 [ext_resource type="Texture2D" uid="uid://2q7paj4utw3n" path="res://Images/Title Backround Start Resized Final-2.png.png" id="1_1ehe0"]
 [ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="2_1ehe0"]
 [ext_resource type="Script" uid="uid://7nmxn0wixnhh" path="res://Scripts/main_menu.gd" id="2_ce3w2"]
+[ext_resource type="Script" uid="uid://b1gcfuuq8jmhx" path="res://Scripts/background.gd" id="2_n45e2"]
 
 [node name="Node2D" type="Node2D" unique_id=1618790048]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1217831159]
+[node name="background_sprite" type="Sprite2D" parent="." unique_id=1217831159]
 texture_filter = 1
-position = Vector2(576, 324)
-scale = Vector2(1.6891496, 1.6875)
+position = Vector2(576.5, 324)
+scale = Vector2(1.6906159, 1.6875)
 texture = ExtResource("1_1ehe0")
+script = ExtResource("2_n45e2")
 
 [node name="Control" type="Control" parent="." unique_id=424024459]
 layout_mode = 3

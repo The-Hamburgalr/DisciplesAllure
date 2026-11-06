@@ -1,10 +1,13 @@
 extends Control
+@onready var sprite_2d: Sprite2D = $"../Sprite2D"
 
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	$".".grab_focus()
+	Globals.screen_size_x = get_viewport().size.x
+	Globals.screen_size_y = get_viewport().size.y
 	#pause_menu.visible = false
 
 

@@ -25,7 +25,7 @@ Globals="*uid://b2dreav371pom"
 [display]
 
 window/size/mode=2
-window/stretch/mode="canvas_items"
+window/stretch/mode="viewport"
 window/stretch/aspect="expand"
 
 [editor_plugins]
