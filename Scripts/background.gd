@@ -11,5 +11,6 @@ func _ready() -> void:
 	Globals.screen_size_y = get_viewport().size.y
 	scale_upto_x = Globals.screen_size_x/sprite_size_x
 	scale_upto_y = Globals.screen_size_y/sprite_size_y
+	
 	scale.x = scale_upto_x
 	scale.y = scale_upto_y
