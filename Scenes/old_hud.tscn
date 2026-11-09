@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ckwgaoef3qam0" path="res://Images/Fuhosen Coin.png" id="3_ch7nv"]
 
 [node name="Hud" type="Control" unique_id=1025926437]
+texture_filter = 1
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
@@ -31,6 +32,7 @@ step = 25.0
 value = 100.0
 exp_edit = true
 rounded = true
+metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="." unique_id=585538548]
 texture_filter = 1
@@ -48,6 +50,7 @@ theme_override_fonts/font = ExtResource("2_bjfho")
 text = "Health"
 horizontal_alignment = 1
 vertical_alignment = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="health" type="ProgressBar" parent="." unique_id=1612024865]
 texture_filter = 1
@@ -64,6 +67,7 @@ offset_bottom = 607.0
 theme_override_fonts/font = ExtResource("2_bjfho")
 step = 0.0
 value = 100.0
+metadata/_edit_use_anchors_ = true
 
 [node name="Label2" type="Label" parent="." unique_id=1533445869]
 texture_filter = 1
@@ -81,6 +85,7 @@ theme_override_fonts/font = ExtResource("2_bjfho")
 text = "Mana"
 horizontal_alignment = 1
 vertical_alignment = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=268978837]
 texture_filter = 1
@@ -97,3 +102,4 @@ offset_right = 286.0
 offset_bottom = 112.0
 theme_override_fonts/font = ExtResource("2_bjfho")
 text = "74893713748178310438910739473841738971209483714"
+metadata/_edit_use_anchors_ = true

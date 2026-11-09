@@ -287,8 +287,9 @@ script = ExtResource("2_024ki")
 anchors_preset = -1
 anchor_right = 0.035
 anchor_bottom = 0.062000003
+offset_top = 42.0
 offset_right = -0.3199997
-offset_bottom = -0.1760025
+offset_bottom = 41.823997
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=979493311]
 texture_filter = 1
