@@ -7,7 +7,7 @@ var test
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	get_viewport().size = Vector2(Globals.screen_size_x, Globals.screen_size_y)
+	#get_viewport().size = Vector2(Globals.screen_size_x, Globals.screen_size_y)
 	test = get_viewport().get_visible_rect().size
 	Globals.screen_size_x = get_window().size.x
 	Globals.screen_size_y = get_window().size.y

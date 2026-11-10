@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://cr52eh3l63kve"]
 
 [ext_resource type="Script" uid="uid://hvxl0s0dcbkn" path="res://Scripts/character.gd" id="1_k8hhx"]
-[ext_resource type="Script" uid="uid://ka1anuf4o2ie" path="res://Scripts/canvas_layer.gd" id="2_024ki"]
 [ext_resource type="AudioStream" uid="uid://bht33oxh4i5ha" path="res://Sounds/871706__cat-fox_alex__8-bit-fx_jump-3.wav" id="3_b8nu6"]
 [ext_resource type="Texture2D" uid="uid://cpm5kfcrm870a" path="res://Images/Animation/main_character_walking.png" id="4_024ki"]
 [ext_resource type="Texture2D" uid="uid://daaxoxmpiw1jk" path="res://Images/Animation/Staff Animate.png" id="4_keg3j"]
@@ -9,6 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://dvduiudojoel3" path="res://Images/particals/staff partical v2.png" id="5_q6spo"]
 [ext_resource type="Texture2D" uid="uid://bd86l4wj14kpk" path="res://Images/particals/white staff partical.png" id="6_fsers"]
 [ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/old_hud.tscn" id="8_1fj1i"]
+[ext_resource type="PackedScene" uid="uid://dfnevmihvid2v" path="res://Scenes/pausemenu.tscn" id="9_024ki"]
+[ext_resource type="FontFile" uid="uid://buj7g0k6flto0" path="res://go3v2.ttf" id="10_esnnb"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5av31"]
 atlas = ExtResource("4_024ki")
@@ -280,17 +281,6 @@ size = Vector2(8, 78)
 [node name="MainPlayer" type="CharacterBody2D" unique_id=1697114970]
 script = ExtResource("1_k8hhx")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=781385392]
-script = ExtResource("2_024ki")
-
-[node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
-anchors_preset = -1
-anchor_right = 0.035
-anchor_bottom = 0.062000003
-offset_top = 42.0
-offset_right = -0.3199997
-offset_bottom = 41.823997
-
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=979493311]
 texture_filter = 1
 position = Vector2(5.9604645e-07, -0.50000167)
@@ -349,3 +339,53 @@ process_material = SubResource("ParticleProcessMaterial_07lxg")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="staff_body" unique_id=595978598]
 position = Vector2(37, 10)
 shape = SubResource("RectangleShape2D_71vtc")
+
+[node name="PauseMenu" parent="." unique_id=1541527165 instance=ExtResource("9_024ki")]
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="PauseMenu" unique_id=1431465201]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -89.5
+offset_top = -70.0
+offset_right = 89.5
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 20
+
+[node name="PauseLabel" type="Label" parent="PauseMenu/VBoxContainer2" unique_id=2118164100]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_esnnb")
+theme_override_font_sizes/font_size = 75
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="PauseMenu/VBoxContainer2" unique_id=548599718]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_esnnb")
+theme_override_font_sizes/font_size = 50
+text = "Resume"
+
+[node name="RestartButton" type="Button" parent="PauseMenu/VBoxContainer2" unique_id=1891706425]
+layout_mode = 2
+
+[node name="QuitButton" type="Button" parent="PauseMenu/VBoxContainer2" unique_id=1496699041]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_esnnb")
+theme_override_font_sizes/font_size = 50
+text = "Quit"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=334497066]
+
+[node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
+anchors_preset = -1
+anchor_right = 0.035
+anchor_bottom = 0.062000003
+offset_top = 42.0
+offset_right = 0.0
+offset_bottom = 42.0
