@@ -5,7 +5,12 @@ var test
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	scale.x = get_viewport().size.x / 648
-	scale.y =get_viewport().size.y / 448
-	print(scale.y, ' ',get_viewport().size.y)
-	print(scale.x, " ",get_viewport().size.x)
+	test = get_viewport().get_visible_rect().size
+	Globals.screen_size_x = get_window().size.x
+	Globals.screen_size_y = get_window().size.y
+	scale_upto_x = Globals.screen_size_x / test.x
+	scale_upto_y = Globals.screen_size_y / test.y
+	print(scale_upto_x)
+	print(scale_upto_y)
+	scale.x = scale_upto_x
+	scale.y = scale_upto_y
