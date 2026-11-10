@@ -17,7 +17,7 @@ var konami = 0
 
 
 func _ready() -> void:
-	pass
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 
 #exits the game to the main menu

@@ -6,7 +6,6 @@
 [ext_resource type="Script" uid="uid://dtaaeb6w0khvq" path="res://Scenes/Coin spawner.gd" id="3_k8hhx"]
 [ext_resource type="Script" uid="uid://cwknxednd6eqh" path="res://Scenes/area_2d.gd" id="4_7t4b2"]
 [ext_resource type="PackedScene" uid="uid://b640ceeocy74x" path="res://Scenes/coin.tscn" id="5_b8nu6"]
-[ext_resource type="PackedScene" uid="uid://dfnevmihvid2v" path="res://Scenes/pausemenu.tscn" id="7_105ll"]
 [ext_resource type="PackedScene" uid="uid://daqrv10n0d8ww" path="res://Scenes/fireball.tscn" id="8_105ll"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3jdy6"]
@@ -634,10 +633,6 @@ script = ExtResource("4_7t4b2")
 position = Vector2(44, 686.5)
 scale = Vector2(16.4, 1)
 shape = SubResource("RectangleShape2D_so1ba")
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1209837036]
-
-[node name="Pausemenu" parent="CanvasLayer" unique_id=1541527165 instance=ExtResource("7_105ll")]
 
 [node name="coin" parent="." unique_id=1196702076 instance=ExtResource("5_b8nu6")]
 position = Vector2(396, 588)

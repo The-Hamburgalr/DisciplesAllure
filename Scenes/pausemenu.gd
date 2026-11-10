@@ -16,9 +16,9 @@ func pause_and_unpause():
 	self.visible = pause_toggle
 	
 	if pause_toggle:
-		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	else:
-		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 		
 
 
@@ -31,8 +31,11 @@ func _on_resume_button_pressed() -> void:
 	
 	
 func _on_restart_button_pressed() -> void:
-	get_tree().reload_current_scene()
 	pause_and_unpause()
+	get_tree().reload_current_scene()
+	
+	print("restart")
 
 func _on_quit_button_pressed() -> void:
 	get_tree().quit
+	print("quit")

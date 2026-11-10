@@ -340,9 +340,13 @@ process_material = SubResource("ParticleProcessMaterial_07lxg")
 position = Vector2(37, 10)
 shape = SubResource("RectangleShape2D_71vtc")
 
-[node name="PauseMenu" parent="." unique_id=1541527165 instance=ExtResource("9_024ki")]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=334497066]
+process_mode = 3
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="PauseMenu" unique_id=1431465201]
+[node name="PauseMenu" parent="CanvasLayer" unique_id=1541527165 instance=ExtResource("9_024ki")]
+process_mode = 0
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/PauseMenu" unique_id=1431465201]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -358,29 +362,28 @@ grow_vertical = 2
 size_flags_horizontal = 4
 theme_override_constants/separation = 20
 
-[node name="PauseLabel" type="Label" parent="PauseMenu/VBoxContainer2" unique_id=2118164100]
+[node name="PauseLabel" type="Label" parent="CanvasLayer/PauseMenu/VBoxContainer2" unique_id=2118164100]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("10_esnnb")
 theme_override_font_sizes/font_size = 75
 text = "Paused"
 horizontal_alignment = 1
 
-[node name="ResumeButton" type="Button" parent="PauseMenu/VBoxContainer2" unique_id=548599718]
+[node name="ResumeButton" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer2" unique_id=548599718]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("10_esnnb")
 theme_override_font_sizes/font_size = 50
 text = "Resume"
 
-[node name="RestartButton" type="Button" parent="PauseMenu/VBoxContainer2" unique_id=1891706425]
+[node name="RestartButton" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer2" unique_id=1891706425]
 layout_mode = 2
+text = "Restart"
 
-[node name="QuitButton" type="Button" parent="PauseMenu/VBoxContainer2" unique_id=1496699041]
+[node name="QuitButton" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer2" unique_id=1496699041]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("10_esnnb")
 theme_override_font_sizes/font_size = 50
 text = "Quit"
-
-[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=334497066]
 
 [node name="Hud" parent="CanvasLayer" unique_id=1025926437 instance=ExtResource("8_1fj1i")]
 anchors_preset = -1
@@ -389,3 +392,7 @@ anchor_bottom = 0.062000003
 offset_top = 42.0
 offset_right = 0.0
 offset_bottom = 42.0
+
+[connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer2/ResumeButton" to="CanvasLayer/PauseMenu" method="_on_resume_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer2/RestartButton" to="CanvasLayer/PauseMenu" method="_on_restart_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer2/QuitButton" to="CanvasLayer/PauseMenu" method="_on_quit_button_pressed"]
