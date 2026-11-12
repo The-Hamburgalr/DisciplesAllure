@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://dvduiudojoel3" path="res://Images/particals/staff partical v2.png" id="5_q6spo"]
 [ext_resource type="Texture2D" uid="uid://bd86l4wj14kpk" path="res://Images/particals/white staff partical.png" id="6_fsers"]
 [ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/old_hud.tscn" id="8_1fj1i"]
+[ext_resource type="Script" uid="uid://c8071ego0m8nn" path="res://Scenes/pausemenu.gd" id="9_esnnb"]
 [ext_resource type="FontFile" uid="uid://buj7g0k6flto0" path="res://go3v2.ttf" id="10_esnnb"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5av31"]
@@ -350,47 +351,40 @@ offset_top = 42.0
 offset_right = 0.0
 offset_bottom = 42.0
 
-[node name="Pausemenu" type="Control" parent="CanvasLayer" unique_id=375987360]
+[node name="PauseMenu" type="Control" parent="CanvasLayer" unique_id=105956204]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchor_right = 0.089
+anchor_bottom = 0.062000003
+offset_right = 0.12799835
+offset_bottom = -0.1760025
+script = ExtResource("9_esnnb")
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="CanvasLayer/Pausemenu" unique_id=1431465201]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PauseMenu" unique_id=1888497341]
 layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 72.5
-offset_top = 151.5
-offset_right = 335.5
-offset_bottom = 456.5
-grow_horizontal = 2
-grow_vertical = 2
-size_flags_horizontal = 4
-theme_override_constants/separation = 20
+anchors_preset = -1
+anchor_right = 5.05
+anchor_bottom = 5.0750003
+offset_right = -162.0
+offset_bottom = -163.00002
 
-[node name="PauseLabel" type="Label" parent="CanvasLayer/Pausemenu/VBoxContainer2" unique_id=2118164100]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("10_esnnb")
-theme_override_font_sizes/font_size = 75
-text = "Paused"
-horizontal_alignment = 1
-
-[node name="ResumeButton" type="Button" parent="CanvasLayer/Pausemenu/VBoxContainer2" unique_id=548599718]
+[node name="Resume" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer" unique_id=291782860]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("10_esnnb")
 theme_override_font_sizes/font_size = 50
 text = "Resume"
 
-[node name="RestartButton" type="Button" parent="CanvasLayer/Pausemenu/VBoxContainer2" unique_id=1891706425]
+[node name="Restart" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer" unique_id=1258497857]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("10_esnnb")
+theme_override_font_sizes/font_size = 50
 text = "Restart"
 
-[node name="QuitButton" type="Button" parent="CanvasLayer/Pausemenu/VBoxContainer2" unique_id=1496699041]
+[node name="Quit" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer" unique_id=808167923]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("10_esnnb")
 theme_override_font_sizes/font_size = 50
 text = "Quit"
+
+[connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Resume" to="CanvasLayer/PauseMenu" method="_on_resume_pressed"]
+[connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Restart" to="CanvasLayer/PauseMenu" method="_on_restart_pressed"]
+[connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Quit" to="CanvasLayer/PauseMenu" method="_on_quit_pressed"]
