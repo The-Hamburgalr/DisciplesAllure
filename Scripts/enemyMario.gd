@@ -24,5 +24,6 @@ func _on_timer_timeout() -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	if body.name == "Player":
-		emit_signal ("player_died", body)
+	print(body)
+	if body.name == "CharacterBody2D":
+		Globals.health -= 30
