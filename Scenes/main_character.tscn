@@ -355,17 +355,27 @@ offset_bottom = 42.0
 layout_mode = 3
 anchor_right = 0.089
 anchor_bottom = 0.062000003
-offset_right = 0.12799835
-offset_bottom = -0.1760025
+offset_left = 550.0
+offset_top = 303.0
+offset_right = 550.128
+offset_bottom = 302.824
+size_flags_horizontal = 4
+size_flags_vertical = 4
 script = ExtResource("9_esnnb")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/PauseMenu" unique_id=1888497341]
 layout_mode = 1
 anchors_preset = -1
-anchor_right = 5.05
-anchor_bottom = 5.0750003
-offset_right = -162.0
-offset_bottom = -163.00002
+anchor_left = -2.5970001
+anchor_top = -2.0370002
+anchor_right = 3.5970001
+anchor_bottom = 3.0370002
+offset_left = 0.0024642944
+offset_top = -0.019989014
+offset_right = -0.002456665
+offset_bottom = 0.019989014
+grow_horizontal = 2
+grow_vertical = 2
 
 [node name="Resume" type="Button" parent="CanvasLayer/PauseMenu/VBoxContainer" unique_id=291782860]
 layout_mode = 2
