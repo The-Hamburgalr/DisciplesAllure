@@ -26,16 +26,16 @@ func pause_and_unpause():
 
 
 
-func _on_resume_button_pressed() -> void:
+
 	pause_and_unpause()
 	
 	
-func _on_restart_button_pressed() -> void:
+
 	pause_and_unpause()
 	get_tree().reload_current_scene()
 	
 	print("restart")
 
-func _on_quit_button_pressed() -> void:
-	get_tree().quit
+
+	get_tree().quit()
 	print("quit")
