@@ -3,7 +3,6 @@ extends CharacterBody2D
 var alive = true
 const SPEED = 300.0
 const JUMP_VELOCITY = -850.0
-var player_health = 100
 var player_mana = 100
 var konami = 0
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D

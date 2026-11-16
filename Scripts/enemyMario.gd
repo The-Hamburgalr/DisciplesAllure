@@ -2,6 +2,8 @@ extends Area2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
 
+
+var player_health := 100
 signal player_died
 const SPEED = 100.0
 var direction = -1.0
@@ -25,5 +27,9 @@ func _on_timer_timeout() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	print(body)
-	if body.name == "CharacterBody2D":
-		Globals.health -= 30
+	print(body.name)
+	print(Globals.health)
+	if body.name == "main_player":
+		Globals.health == Globals.health - 30
+		print("Damage 30")
+		
