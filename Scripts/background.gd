@@ -5,4 +5,4 @@ var sprite_size_y = texture.get_size().y #get_rect().size.y
 
 
 func _ready() -> void:
-	scale = get_viewport().get_visible_rect().size / Vector2(648, 356)
+	scale = get_viewport().get_visible_rect().size / Vector2(648, 548)

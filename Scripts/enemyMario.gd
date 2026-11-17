@@ -1,5 +1,6 @@
 extends Area2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 
 
 
@@ -26,10 +27,7 @@ func _on_timer_timeout() -> void:
 
 
 func _on_body_entered(body: Node2D) -> void:
-	print(body)
-	print(body.name)
-	print(Globals.health)
-	if body.name == "main_player":
-		Globals.health == Globals.health - 30
-		print("Damage 30")
+	if body.name == "CharacterBody2D":
+		Globals.health -= 30.0
+		print(Globals.health)
 		
