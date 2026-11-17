@@ -12,22 +12,27 @@ func _ready() -> void:
 	fireball.position.y = Globals.staff_position_y
 	fireball.hide()
 
-
+func cast_fireball(delta: float):
+	print(direction)
+	fireball.position.x = Globals.staff_position_x
+	print(fireball.position.x)
+	fireball.position.y = Globals.staff_position_y
+	print(fireball.position.y)
+	fireball.show()
+	print("doesn't break")
+	while hit_somthing != true:
+		if hit_somthing == false:
+			fireball.position.x += SPEED * direction * delta
+			print('moving')
+		elif hit_somthing == true:
+			fireball.hide()
+			print("not moving")
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("cast spell"):
-		print(direction)
-		fireball.position.x = Globals.staff_position_x
-		print(fireball.position.x)
-		fireball.position.y = Globals.staff_position_y
-		print(fireball.position.y)
-		fireball.show()
-		print("doesn't break")
-		if hit_somthing == false:
-			fireball.position.x += SPEED * direction * delta
-		elif hit_somthing == true:
-			fireball.hide()
+		cast_fireball(delta)
+
 	
 
 
