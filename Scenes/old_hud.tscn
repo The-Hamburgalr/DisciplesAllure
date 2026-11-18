@@ -30,8 +30,6 @@ offset_bottom = 607.0
 theme_override_fonts/font = ExtResource("2_bjfho")
 step = 25.0
 value = 100.0
-exp_edit = true
-rounded = true
 metadata/_edit_use_anchors_ = true
 
 [node name="Label" type="Label" parent="." unique_id=585538548]

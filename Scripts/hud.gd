@@ -10,13 +10,18 @@ var alive = true
 var coin_ammount = Globals.coin_ammount
 
 
-
+func refill_mana():
+	Globals.wait(20)
+	while Globals.mana < 100.0:
+		Globals.mana += 1
+		Globals.wait(15)
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	Globals.mana = 100.0
 	Globals.health = 100.0
 	health.value = Globals.health
-	mana.value = 100.0
+	mana.value = Globals.mana
 	hud.show()
 	
 func _damage(damage: int):
@@ -31,6 +36,7 @@ func check_health():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	mana.value = Globals.mana
 	health.value = Globals.health
 	coin_ammount = Globals.coin_ammount
 	check_health()
@@ -38,6 +44,8 @@ func _process(delta: float) -> void:
 		#damage = 14 will use when ai has different damage values
 		_damage(damage)
 	coin_counter.text = str(coin_ammount)
+	if Globals.mana < 100.0:
+		refill_mana()
 	
 		
 func die() -> void:
@@ -46,5 +54,7 @@ func die() -> void:
 	hud.hide()
 	get_tree().change_scene_to_file("res://Scenes/you died menu.tscn")
 	Globals.health = 100.0
+	
+
 
 		

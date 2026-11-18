@@ -10,6 +10,7 @@ func _ready() -> void:
 	fireball.hide()
 
 func cast_fireball(delta: float):
+	Globals.mana -= 15
 	print(Globals.player_direction)
 	fireball.position = Globals.staff_position_cords
 	print(fireball.position.y)
