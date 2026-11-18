@@ -193,7 +193,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0ltdr"]
-size = Vector2(37, 98)
+size = Vector2(25, 93)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nlild"]
 atlas = ExtResource("4_keg3j")
@@ -288,11 +288,10 @@ scale = Vector2(1.53125, 1.515625)
 sprite_frames = SubResource("SpriteFrames_so1ba")
 animation = &"Walking"
 autoplay = "standing"
-frame_progress = 0.9838657
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633419603]
 texture_filter = 1
-position = Vector2(-3.5, -1)
+position = Vector2(-1.5, 0.5)
 shape = SubResource("RectangleShape2D_0ltdr")
 
 [node name="Jump" type="AudioStreamPlayer2D" parent="." unique_id=1212600558]
