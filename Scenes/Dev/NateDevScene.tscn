@@ -3,13 +3,27 @@
 [ext_resource type="Script" uid="uid://c2y52gbki2r8p" path="res://Scripts/nate_dev_scene.gd" id="1_63auu"]
 [ext_resource type="PackedScene" uid="uid://cr52eh3l63kve" path="res://Scenes/main_character.tscn" id="1_l1yre"]
 [ext_resource type="PackedScene" uid="uid://dn8320jldxhi5" path="res://Scenes/mario.tscn" id="2_54okl"]
-[ext_resource type="PackedScene" uid="uid://dfnevmihvid2v" path="res://Scenes/pausemenu.tscn" id="4_arpap"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_71vtc"]
 size = Vector2(1153, 20)
 
 [node name="devWorldNate" type="Node2D" unique_id=1594370862]
 script = ExtResource("1_63auu")
+
+[node name="EnemyMario5" parent="." unique_id=69851127 instance=ExtResource("2_54okl")]
+position = Vector2(1965, 1794)
+
+[node name="EnemyMario4" parent="." unique_id=1914013833 instance=ExtResource("2_54okl")]
+position = Vector2(1310, 1196)
+
+[node name="EnemyMario2" parent="." unique_id=2100764770 instance=ExtResource("2_54okl")]
+position = Vector2(1310, 1196)
+
+[node name="EnemyMario" parent="." unique_id=1024403850 instance=ExtResource("2_54okl")]
+position = Vector2(655, 598)
+
+[node name="EnemyMario3" parent="." unique_id=986129430 instance=ExtResource("2_54okl")]
+position = Vector2(655, 598)
 
 [node name="NateDevScene" type="Node2D" parent="." unique_id=2110434481]
 
@@ -22,15 +36,3 @@ shape = SubResource("RectangleShape2D_71vtc")
 
 [node name="Player" parent="NateDevScene" unique_id=1697114970 instance=ExtResource("1_l1yre")]
 position = Vector2(69, 558)
-
-[node name="Pausemenu2" parent="NateDevScene/Player" unique_id=1541527165 instance=ExtResource("4_arpap")]
-offset_left = 387.0
-offset_top = -378.0
-offset_right = 387.0
-offset_bottom = -378.0
-scale = Vector2(4.1557064, 4.372557)
-
-[node name="Enemies" type="Node2D" parent="NateDevScene" unique_id=2050262480]
-
-[node name="EnemyMario" parent="NateDevScene/Enemies" unique_id=1024403850 instance=ExtResource("2_54okl")]
-position = Vector2(637, 367)
