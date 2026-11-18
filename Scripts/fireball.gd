@@ -28,7 +28,7 @@ func cast_fireball(delta: float):
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("cast spell"):
+	if Input.is_action_just_pressed("cast spell") and Globals.mana > 0 and hit_somthing != true:
 		hit_somthing = false
 		cast_fireball(delta)
 

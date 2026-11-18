@@ -11,13 +11,13 @@ var coin_ammount = Globals.coin_ammount
 
 
 func mana_bar_flash():
-	mana.modulate = "5cbce3"
-	Globals.wait(.5)
-	mana.modulate = "ffffff"
-	Globals.wait(.5)
-	mana.modulate.hex(5cbce3)
-	Globals.wait(.5)
-	mana.modulate.hex(ffffff)
+	mana.self_modulate =Color(0.361, 0.737, 0.89)
+	await Globals.wait(.5)
+	mana.self_modulate =Color(1.0, 1.0, 1.0)
+	await Globals.wait(.5)
+	mana.self_modulate =Color(0.361, 0.737, 0.89)
+	await Globals.wait(.5)
+	mana.self_modulate =Color(1.0, 1.0, 1.0)
 
 
 # Called when the node enters the scene tree for the first time.
@@ -48,7 +48,7 @@ func _process(delta: float) -> void:
 		#damage = 14 will use when ai has different damage values
 		_damage(damage)
 	coin_counter.text = str(coin_ammount)
-	if Globals.mana == 0.0 and Input.is_action_just_pressed("cast spell"):
+	if mana.value == 0.0 and Input.is_action_just_pressed("cast spell"):
 		mana_bar_flash()
 		print("flash")
 		
