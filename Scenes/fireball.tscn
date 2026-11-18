@@ -50,7 +50,7 @@ animations = [{
 size = Vector2(98, 72)
 
 [node name="fireball" type="Area2D" unique_id=703517184]
-scale = Vector2(0.5, 0.5)
+scale = Vector2(0.2, 0.2)
 script = ExtResource("1_0mxqg")
 
 [node name="fireball_sprite" type="AnimatedSprite2D" parent="." unique_id=1618101785]
@@ -59,7 +59,7 @@ sprite_frames = SubResource("SpriteFrames_0ltdr")
 frame_progress = 0.81460387
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1807959045]
-position = Vector2(107, 0)
+position = Vector2(105, 0)
 shape = SubResource("RectangleShape2D_0ltdr")
 
 [connection signal="body_shape_entered" from="." to="." method="_on_body_shape_entered"]

@@ -5,6 +5,7 @@ const SPEED = 300.0
 const JUMP_VELOCITY = -850.0
 var player_mana = 100
 var konami = 0
+var standing_direction
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var staff: AnimatedSprite2D = $staff_body/staff
 @onready var gpu_particles_2d_3: GPUParticles2D = $staff_body/staff/GPUParticles2D3
@@ -25,52 +26,9 @@ func _process(_delta: float) -> void:
 		camera_2d.offset.y = 60
 	elif Input.is_action_just_released("look down"):
 		camera_2d.offset.y =-70
-#<<<<<<< HEAD
-#=======
 	if Input.is_action_just_pressed('exit'):
 		get_tree().change_scene_to_file("res://Scenes/pause_menu.tscn")
-	Globals.staff_position_x = staff.global_position.x
-	Globals.staff_position_y = staff.global_position.y
-	
-#>>>>>>> f4abb3e552b21741225b9daad35b61982f897baf
-	#if Input.is_action_just_pressed("up"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("up"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("look down"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("look down"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("left"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("right"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("left"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("right"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("b button"):
-		#konami += 1
-		#print(konami)
-	#if Input.is_action_just_pressed("jump"):
-		#konami += 1
-		#print(konami)
-	#if konami == 10:
-#<<<<<<< HEAD
-		#coin.coin_ammount = 10000000
-		#print(coin.coin_ammount)
-#=======
-		#Globals.coin_ammount = 10000000
-		
-#>>>>>>> f4abb3e552b21741225b9daad35b61982f897baf
+	Globals.staff_position_cords = Vector2(staff.global_position.x, staff.global_position.y)
 
 
 
@@ -99,11 +57,11 @@ func _physics_process(delta: float) -> void:
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction := Input.get_axis("left", "right")
-	Globals.player_direction = direction
 	if direction:
 		velocity.x = direction * SPEED
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
+
 
 	move_and_slide()
 	
@@ -112,6 +70,13 @@ func _physics_process(delta: float) -> void:
 		
 	elif direction == -1.0:
 		animated_sprite_2d.flip_h = true
+	
+	if animated_sprite_2d.flip_h == false:
+		standing_direction = 1
+	else:
+		standing_direction = 0
+	Globals.player_direction = standing_direction
+		
 		
 	if direction == 1.0:
 		staff.position.y = 1.0
