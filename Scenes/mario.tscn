@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://spxmf7xtgu5" path="res://Images/Kappa Initial.png" id="2_5ue2y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aydnq"]
-size = Vector2(51, 64)
+size = Vector2(32, 63)
 
 [node name="enemyMario" type="Area2D" unique_id=69851127]
 script = ExtResource("1_6lby2")
@@ -16,7 +16,7 @@ texture = ExtResource("2_5ue2y")
 flip_h = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=656507374]
-position = Vector2(-1.5, 0)
+position = Vector2(-1, 0.5)
 shape = SubResource("RectangleShape2D_aydnq")
 
 [node name="Timer" type="Timer" parent="." unique_id=810647422]
