@@ -650,4 +650,13 @@ position = Vector2(714, 326)
 [node name="enemyMario2" parent="." unique_id=1453468637 instance=ExtResource("8_ptwdd")]
 position = Vector2(1152, 575)
 
+[node name="enemyMario3" parent="." unique_id=2147014707 instance=ExtResource("8_ptwdd")]
+position = Vector2(456, 48)
+
+[node name="enemyMario4" parent="." unique_id=1893837871 instance=ExtResource("8_ptwdd")]
+position = Vector2(1001, 429)
+
+[node name="enemyMario5" parent="." unique_id=1915864739 instance=ExtResource("8_ptwdd")]
+position = Vector2(1258, 335)
+
 [connection signal="body_shape_entered" from="Area2D" to="Area2D" method="_on_body_shape_entered"]

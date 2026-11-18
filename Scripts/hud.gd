@@ -10,11 +10,15 @@ var alive = true
 var coin_ammount = Globals.coin_ammount
 
 
-func refill_mana():
-	Globals.wait(20)
-	while Globals.mana < 100.0:
-		Globals.mana += 1
-		Globals.wait(15)
+func mana_bar_flash():
+	mana.modulate = "5cbce3"
+	Globals.wait(.5)
+	mana.modulate = "ffffff"
+	Globals.wait(.5)
+	mana.modulate.hex(5cbce3)
+	Globals.wait(.5)
+	mana.modulate.hex(ffffff)
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -44,8 +48,11 @@ func _process(delta: float) -> void:
 		#damage = 14 will use when ai has different damage values
 		_damage(damage)
 	coin_counter.text = str(coin_ammount)
-	if Globals.mana < 100.0:
-		refill_mana()
+	if Globals.mana == 0.0 and Input.is_action_just_pressed("cast spell"):
+		mana_bar_flash()
+		print("flash")
+		
+		
 	
 		
 func die() -> void:
