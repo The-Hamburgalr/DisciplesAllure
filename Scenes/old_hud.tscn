@@ -145,7 +145,13 @@ theme_override_fonts/font = ExtResource("2_bjfho")
 text = "74893713748178310438910739473841738971209483714"
 metadata/_edit_use_anchors_ = true
 
-[node name="Label3" type="Label" parent="." unique_id=1399262335]
+[node name="Control" type="Control" parent="." unique_id=410122860]
+anchors_preset = 0
+offset_top = 16.0
+offset_right = 40.0
+offset_bottom = 56.0
+
+[node name="Label4" type="Label" parent="Control" unique_id=1399262335]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
@@ -162,11 +168,6 @@ text = "Current Spell"
 horizontal_alignment = 1
 vertical_alignment = 2
 metadata/_edit_use_anchors_ = true
-
-[node name="Control" type="Control" parent="." unique_id=410122860]
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Control" unique_id=115411355]
 position = Vector2(972.99994, 93)

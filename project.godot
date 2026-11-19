@@ -24,6 +24,7 @@ Globals="*uid://b2dreav371pom"
 
 [display]
 
+window/size/mode=2
 window/size/borderless=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"

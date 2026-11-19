@@ -12,7 +12,7 @@ func _ready() -> void:
 func cast_fireball(delta: float):
 	Globals.mana -= 15
 	print(Globals.player_direction)
-	fireball.position = Globals.staff_position_cords
+	fireball.global_position = Globals.staff_position_cords
 	print(fireball.position.y)
 	hit_something = false
 	fireball.show()
@@ -32,6 +32,9 @@ func _physics_process(delta: float) -> void:
 		fireball.position.x += SPEED * Globals.player_direction * delta
 	elif hit_something == true:
 		fireball.hide()
+		global_position = Vector2(1000000, 1000000)
+		print(global_position)
+		
 
 
 
