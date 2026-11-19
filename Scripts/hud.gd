@@ -9,11 +9,12 @@ var alive = true
 @onready var coin_counter: Label = $"coin counter"
 var coin_ammount = Globals.coin_ammount
 @onready var control: Control = $Control
-var spell_id
+var spell_id: int = 0
 @onready var animated_sprite_2d: AnimatedSprite2D = $Control/AnimatedSprite2D
 @onready var label: Label = $Control/Label
 @onready var label_2: Label = $Control/Label2
 @onready var label_3: Label = $Control/Label3
+var konami: int = 1
 
 
 func mana_bar_flash():
@@ -37,6 +38,10 @@ func _ready() -> void:
 	health.value = Globals.health
 	mana.value = Globals.mana
 	hud.show()
+	animated_sprite_2d.show()
+	label.hide()
+	label_2.hide()
+	label_3.hide()
 	
 func _damage(damage: int):
 	Globals.health -= damage
@@ -63,23 +68,93 @@ func _process(delta: float) -> void:
 		print("flash")
 	if Input.is_action_just_pressed("change spell right"):
 		spell_id += 1
+		if spell_id >= 4:
+			spell_id = 0
 		if spell_id == 0:
 			animated_sprite_2d.show()
 			label.hide()
 			label_2.hide()
 			label_3.hide()
+		elif  spell_id == 1:
+			animated_sprite_2d.hide()
+			label.show()
+			label_2.hide()
+			label_3.hide()
+		elif  spell_id == 2:
+			animated_sprite_2d.hide()
+			label.hide()
+			label_2.show()
+			label_3.hide()
+		elif  spell_id == 3:
+			animated_sprite_2d.hide()
+			label.hide()
+			label_2.hide()
+			label_3.show()
+			
+	if Input.is_action_just_pressed("change spell left"):
+		spell_id -= 1
+		print(spell_id)
+		if spell_id < 0:
+			spell_id = 3
+		if spell_id == 0:
+			animated_sprite_2d.show()
+			label.hide()
+			label_2.hide()
+			label_3.hide()
+		elif  spell_id == 1:
+			animated_sprite_2d.hide()
+			label.show()
+			label_2.hide()
+			label_3.hide()
+		elif  spell_id == 2:
+			animated_sprite_2d.hide()
+			label.hide()
+			label_2.show()
+			label_3.hide()
+		elif  spell_id == 3:
+			animated_sprite_2d.hide()
+			label.hide()
+			label_2.hide()
+			label_3.show()
 		
-		
-	
-		
+	#konami code I will get it to work later -steven
+	#if Input.is_action_just_pressed("konami code up"):
+		#konami += 1
+		#print("konami 1")
+	#elif Input.is_action_just_pressed("konami code up") and konami == 1:
+		#konami += 1
+		#print("konami 2")
+	#elif Input.is_action_just_pressed("konami code down") and konami == 2:
+		#konami += 1
+		#print("konami 3")
+	#elif Input.is_action_just_pressed("konami code down") and konami == 3:
+		#konami += 1
+		#print("konami 4")
+	#elif Input.is_action_just_pressed("konami code left") and konami == 4:
+		#konami += 1
+		#print("konami 5")
+	#elif Input.is_action_just_pressed("konami code right") and konami == 5:
+		#konami += 1
+		#print("konami 6")
+	#elif Input.is_action_just_pressed("konami code left") and konami == 6:
+		#konami += 1
+		#print("konami 7")
+	#elif Input.is_action_just_pressed("konami code right") and konami == 7:
+		#konami += 1
+		#print("konami 8")
+	#elif Input.is_action_just_pressed("konami code b") and konami == 8:
+		#konami += 1
+		#print("konami 9")
+	#elif Input.is_action_just_pressed("konami code a") and konami == 9:
+		#konami += 1
+		#print("konami 10")
+	#elif konami == 10:
+		#Globals.coin_ammount = 100000000
+	#else:
+		#konami = 0
+
 func die() -> void:
-	#animated_sprite_2d.animation = "dying" have play a dying animation
 	alive = false
 	hud.hide()
 	get_tree().change_scene_to_file("res://Scenes/you died menu.tscn")
 	Globals.health = 100.0
-	
-	
-
-
-		
