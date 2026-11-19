@@ -23,7 +23,7 @@ func cast_fireball(delta: float):
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("cast spell") and Globals.mana > 0:
+	if Input.is_action_just_pressed("cast spell") and Globals.mana > 14 and Globals.spell_id == 0:
 		hit_something = false
 		cast_fireball(delta)
 
@@ -33,15 +33,7 @@ func _physics_process(delta: float) -> void:
 	elif hit_something == true:
 		fireball.hide()
 		global_position = Vector2(1000000, 1000000)
-		print(global_position)
 		
-
-
-
-
-
-
-
 
 func _on_area_shape_entered(area_rid: RID, area: Area2D, area_shape_index: int, local_shape_index: int) -> void:
 	hit_something = true

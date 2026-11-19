@@ -55,6 +55,7 @@ func check_health():
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	Globals.spell_id = spell_id
 	mana.value = Globals.mana
 	health.value = Globals.health
 	coin_ammount = Globals.coin_ammount
