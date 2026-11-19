@@ -18,6 +18,10 @@ func mana_bar_flash():
 	mana.self_modulate =Color(0.361, 0.737, 0.89)
 	await Globals.wait(.5)
 	mana.self_modulate =Color(1.0, 1.0, 1.0)
+	await Globals.wait(.5)
+	mana.self_modulate =Color(0.361, 0.737, 0.89)
+	await Globals.wait(.5)
+	mana.self_modulate =Color(1.0, 1.0, 1.0)
 
 
 # Called when the node enters the scene tree for the first time.

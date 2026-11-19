@@ -10,3 +10,4 @@ var mana
 
 func wait(seconds: float) -> void:
 	await get_tree().create_timer(seconds).timeout
+	#correct syntax for the wait function "await Globals.wait(seconds_go_here)"
