@@ -8,6 +8,12 @@ var alive = true
 @onready var hud: Control = $"."
 @onready var coin_counter: Label = $"coin counter"
 var coin_ammount = Globals.coin_ammount
+@onready var control: Control = $Control
+var spell_id
+@onready var animated_sprite_2d: AnimatedSprite2D = $Control/AnimatedSprite2D
+@onready var label: Label = $Control/Label
+@onready var label_2: Label = $Control/Label2
+@onready var label_3: Label = $Control/Label3
 
 
 func mana_bar_flash():
@@ -55,6 +61,13 @@ func _process(delta: float) -> void:
 	if mana.value == 0.0 and Input.is_action_just_pressed("cast spell"):
 		mana_bar_flash()
 		print("flash")
+	if Input.is_action_just_pressed("change spell right"):
+		spell_id += 1
+		if spell_id == 0:
+			animated_sprite_2d.show()
+			label.hide()
+			label_2.hide()
+			label_3.hide()
 		
 		
 	
@@ -65,6 +78,7 @@ func die() -> void:
 	hud.hide()
 	get_tree().change_scene_to_file("res://Scenes/you died menu.tscn")
 	Globals.health = 100.0
+	
 	
 
 

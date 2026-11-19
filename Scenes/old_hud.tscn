@@ -3,6 +3,50 @@
 [ext_resource type="Script" uid="uid://bkrodvyx2g3ck" path="res://Scripts/hud.gd" id="1_fccik"]
 [ext_resource type="FontFile" uid="uid://cipjybpkwsg46" path="res://Momos_pt-Regular.ttf" id="2_bjfho"]
 [ext_resource type="Texture2D" uid="uid://dxtdiurifaspq" path="res://Images/CoinIcon.png" id="3_ch7nv"]
+[ext_resource type="Texture2D" uid="uid://qclkd587gcow" path="res://Images/Animation/Fireball.png" id="4_1yccv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rs72n"]
+atlas = ExtResource("4_1yccv")
+region = Rect2(0, 0, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5rs0q"]
+atlas = ExtResource("4_1yccv")
+region = Rect2(768, 0, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kds6u"]
+atlas = ExtResource("4_1yccv")
+region = Rect2(0, 768, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00lk3"]
+atlas = ExtResource("4_1yccv")
+region = Rect2(768, 768, 768, 768)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_554pi"]
+atlas = ExtResource("4_1yccv")
+region = Rect2(0, 1536, 768, 768)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_so1ba"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rs72n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5rs0q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kds6u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00lk3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_554pi")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="Hud" type="Control" unique_id=1025926437]
 texture_filter = 1
@@ -12,8 +56,8 @@ offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_fccik")
 metadata/_edit_use_anchors_ = true
-metadata/_edit_vertical_guides_ = [31.0]
-metadata/_edit_horizontal_guides_ = [55.0, 75.0]
+metadata/_edit_vertical_guides_ = [31.0, 962.0, 1003.0]
+metadata/_edit_horizontal_guides_ = [55.0, 75.0, 111.0]
 
 [node name="mana" type="ProgressBar" parent="." unique_id=1316211910]
 texture_filter = 1
@@ -100,3 +144,56 @@ offset_bottom = 112.0
 theme_override_fonts/font = ExtResource("2_bjfho")
 text = "74893713748178310438910739473841738971209483714"
 metadata/_edit_use_anchors_ = true
+
+[node name="Label3" type="Label" parent="." unique_id=1399262335]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -23.176874
+anchor_top = -18.515
+anchor_right = -23.176874
+anchor_bottom = -18.515
+offset_left = 1832.075
+offset_top = 794.6
+offset_right = 1981.075
+offset_bottom = 817.6
+theme_override_fonts/font = ExtResource("2_bjfho")
+text = "Current Spell"
+horizontal_alignment = 1
+vertical_alignment = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="." unique_id=410122860]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Control" unique_id=115411355]
+position = Vector2(972.99994, 93)
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_so1ba")
+frame_progress = 0.36727786
+
+[node name="Label" type="Label" parent="Control" unique_id=2039314515]
+layout_mode = 0
+offset_left = 966.0
+offset_top = 81.0
+offset_right = 1006.0
+offset_bottom = 104.0
+text = "shield"
+
+[node name="Label2" type="Label" parent="Control" unique_id=2018182573]
+layout_mode = 0
+offset_left = 966.0
+offset_top = 81.0
+offset_right = 1006.0
+offset_bottom = 104.0
+text = "double jump"
+
+[node name="Label3" type="Label" parent="Control" unique_id=1127386615]
+layout_mode = 0
+offset_left = 966.0
+offset_top = 81.0
+offset_right = 1006.0
+offset_bottom = 104.0
+text = "wall"
