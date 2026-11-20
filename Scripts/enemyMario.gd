@@ -40,5 +40,5 @@ func _on_area_shape_entered(area_rid: RID, area: Area2D, area_shape_index: int, 
 	if area.name == "fireball":
 		enemy_health -= 34
 		if enemy_health <= 0:
-			collision_shape_2d.disabled = true
+			set_deferred("monitoring", false)
 			hide()

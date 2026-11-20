@@ -8,6 +8,7 @@ var screen_size_y
 var player_direction_fireball
 var mana
 var spell_id
+var fireball_cooldown
 
 func wait(seconds: float) -> void:
 	await get_tree().create_timer(seconds).timeout

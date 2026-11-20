@@ -15,7 +15,8 @@ var spell_id: int = 0
 @onready var label_2: Label = $Control/Label2
 @onready var label_3: Label = $Control/Label3
 var konami: int = 1
-
+@onready var cooldown: Label = $Control/Control/cooldown
+var time_left: float = 0.0
 
 func mana_bar_flash():
 	mana.self_modulate =Color(0.361, 0.737, 0.89)
@@ -42,6 +43,16 @@ func _ready() -> void:
 	label.hide()
 	label_2.hide()
 	label_3.hide()
+	cooldown.hide()
+	
+func countdown(seconds: int):
+	cooldown.show()
+	time_left = seconds
+	while time_left > 0:
+		time_left -= 0.01
+		cooldown.text = str(time_left)
+		await Globals.wait(0.01)
+	cooldown.hide()
 	
 func _damage(damage: int):
 	Globals.health -= damage
@@ -118,6 +129,8 @@ func _process(delta: float) -> void:
 			label_2.hide()
 			label_3.show()
 		
+		if Globals.fireball_cooldown == true:
+			countdown(2)
 	#konami code I will get it to work later -steven
 	#if Input.is_action_just_pressed("konami code up"):
 		#konami += 1

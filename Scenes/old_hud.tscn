@@ -198,3 +198,16 @@ offset_top = 81.0
 offset_right = 1006.0
 offset_bottom = 104.0
 text = "wall"
+
+[node name="Control" type="Control" parent="Control" unique_id=1307509350]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="cooldown" type="Label" parent="Control/Control" unique_id=1368972777]
+layout_mode = 0
+offset_left = 948.0
+offset_top = 112.0
+offset_right = 1023.0
+offset_bottom = 135.0
+text = "cooldown"

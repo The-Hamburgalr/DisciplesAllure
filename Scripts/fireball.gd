@@ -3,11 +3,18 @@ const SPEED = 250.0
 @onready var fireball: Area2D = $"."
 @onready var fireball_sprite: AnimatedSprite2D = $fireball_sprite
 var hit_something: bool = false
+var cooldown: bool = false
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	fireball.hide()
+
+func cooldown_function():
+	cooldown = true
+	Globals.fireball_cooldown = cooldown
+	await Globals.wait(2)
+	cooldown = false
 
 func cast_fireball(delta: float):
 	Globals.mana -= 15
@@ -18,14 +25,14 @@ func cast_fireball(delta: float):
 	fireball.show()
 	print("doesn't break")
 	print("direction",Globals.player_direction)
-	await Globals.wait(2)
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("cast spell") and Globals.mana > 14 and Globals.spell_id == 0:
+	if Input.is_action_just_pressed("cast spell") and Globals.mana > 14 and Globals.spell_id == 0 and cooldown == false:
 		hit_something = false
 		cast_fireball(delta)
+		cooldown_function()
 
 func _physics_process(delta: float) -> void:
 	if hit_something == false:
