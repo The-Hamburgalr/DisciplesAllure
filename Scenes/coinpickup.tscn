@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cg5rto5rdd16l"]
+
+[ext_resource type="Texture2D" uid="uid://corhcnumqah14" path="res://Images/GetImage.png" id="1_6uwg7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_71vtc"]
+
+[sub_resource type="Animation" id="Animation_mke1r"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_owe2e"]
+resource_name = "spinning"
+loop_mode = 1
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sk6cx"]
+_data = {
+&"RESET": SubResource("Animation_mke1r"),
+&"spinning": SubResource("Animation_owe2e")
+}
+
+[node name="Coinpickup" type="CharacterBody2D" unique_id=184852553]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2055731963]
+shape = SubResource("CircleShape2D_71vtc")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1414132100]
+libraries/ = SubResource("AnimationLibrary_sk6cx")
+autoplay = &"spinning"
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1102575926]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=615985849]
+texture = ExtResource("1_6uwg7")
+hframes = 3
+vframes = 4
+frame = 9
