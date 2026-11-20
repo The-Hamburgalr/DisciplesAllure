@@ -9,8 +9,7 @@
 
 [node name="background_sprite" type="Sprite2D" parent="." unique_id=1217831159]
 texture_filter = 1
-position = Vector2(576.99994, 324)
-scale = Vector2(1.6906159, 1.6875)
+position = Vector2(343, 455)
 texture = ExtResource("1_1ehe0")
 script = ExtResource("2_n45e2")
 
