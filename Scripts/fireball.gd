@@ -15,6 +15,7 @@ func cooldown_function():
 	Globals.fireball_cooldown = cooldown
 	await Globals.wait(2)
 	cooldown = false
+	Globals.fireball_cooldown = cooldown
 
 func cast_fireball(delta: float):
 	Globals.mana -= 15

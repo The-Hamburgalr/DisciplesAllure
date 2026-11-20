@@ -53,6 +53,11 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed('jump') and is_on_floor():
 		velocity.y = JUMP_VELOCITY
 		jump.play()
+	if Input.is_action_just_pressed("jump") and not is_on_floor() and Globals.spell_id == 2 and Globals.mana >= 6 and Globals.double_jump_cooldown == false:
+		velocity.y = JUMP_VELOCITY
+		Globals.mana -= 6
+		jump.play()
+		Globals.double_jump_cooldown = true
 
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.

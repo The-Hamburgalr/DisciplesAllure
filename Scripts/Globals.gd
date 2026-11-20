@@ -9,6 +9,7 @@ var player_direction_fireball
 var mana
 var spell_id
 var fireball_cooldown
+var double_jump_cooldown: bool = false
 
 func wait(seconds: float) -> void:
 	await get_tree().create_timer(seconds).timeout

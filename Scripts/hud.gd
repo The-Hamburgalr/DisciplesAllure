@@ -48,7 +48,7 @@ func _ready() -> void:
 func countdown(seconds: int):
 	cooldown.show()
 	time_left = seconds
-	while time_left > 0:
+	while time_left >= 0:
 		time_left -= 0.01
 		cooldown.text = str(time_left)
 		await Globals.wait(0.01)
@@ -68,8 +68,17 @@ func check_health():
 func _process(delta: float) -> void:
 	Globals.spell_id = spell_id
 	mana.value = Globals.mana
+	Globals.mana= mana.value
 	health.value = Globals.health
 	coin_ammount = Globals.coin_ammount
+	if Globals.fireball_cooldown == true:
+		countdown(2)
+		await Globals.wait(2)
+		Globals.fireball_cooldown = false
+	if Globals.double_jump_cooldown == true:
+		countdown(1)
+		await Globals.wait(1)
+		Globals.double_jump_cooldown = false
 	check_health()
 	if Input.is_action_just_pressed("hurt (remove later)"):
 		#damage = 14 will use when ai has different damage values
@@ -129,8 +138,7 @@ func _process(delta: float) -> void:
 			label_2.hide()
 			label_3.show()
 		
-		if Globals.fireball_cooldown == true:
-			countdown(2)
+		
 	#konami code I will get it to work later -steven
 	#if Input.is_action_just_pressed("konami code up"):
 		#konami += 1
