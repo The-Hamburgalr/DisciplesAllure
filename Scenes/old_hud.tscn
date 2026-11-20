@@ -93,7 +93,7 @@ horizontal_alignment = 1
 vertical_alignment = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="health" type="ProgressBar" parent="." unique_id=1612024865]
+[node name="health" type="ProgressBar" parent="." unique_id=348268320]
 texture_filter = 1
 layout_mode = 1
 anchors_preset = -1
@@ -106,7 +106,6 @@ offset_top = 580.0
 offset_right = 1104.0
 offset_bottom = 607.0
 theme_override_fonts/font = ExtResource("2_bjfho")
-step = 0.0
 value = 100.0
 metadata/_edit_use_anchors_ = true
 

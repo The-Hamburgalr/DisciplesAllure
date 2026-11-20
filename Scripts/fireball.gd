@@ -4,11 +4,13 @@ const SPEED = 250.0
 @onready var fireball_sprite: AnimatedSprite2D = $fireball_sprite
 var hit_something: bool = false
 var cooldown: bool = false
+var player_direction
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	fireball.hide()
+	player_direction = Globals.player_direction
 
 func cooldown_function():
 	cooldown = true
@@ -18,6 +20,11 @@ func cooldown_function():
 	Globals.fireball_cooldown = cooldown
 
 func cast_fireball(delta: float):
+	player_direction = Globals.player_direction
+	if player_direction == 1:
+		fireball_sprite.flip_h = false
+	else:
+		fireball_sprite.flip_h= true
 	Globals.mana -= 15
 	print(Globals.player_direction)
 	fireball.global_position = Globals.staff_position_cords
@@ -37,7 +44,7 @@ func _process(delta: float) -> void:
 
 func _physics_process(delta: float) -> void:
 	if hit_something == false:
-		fireball.position.x += SPEED * Globals.player_direction * delta
+		fireball.position.x += SPEED * player_direction * delta
 	elif hit_something == true:
 		fireball.hide()
 		global_position = Vector2(1000000, 1000000)

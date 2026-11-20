@@ -79,7 +79,7 @@ func _physics_process(delta: float) -> void:
 	if animated_sprite_2d.flip_h == false:
 		standing_direction = 1
 	else:
-		standing_direction = 0
+		standing_direction = -1
 	Globals.player_direction = standing_direction
 		
 		

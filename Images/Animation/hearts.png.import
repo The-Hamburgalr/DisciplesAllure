@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://corhcnumqah14"
-path="res://.godot/imported/GetImage.png-b25b6c920334324b44d2611b53fd339b.ctex"
+uid="uid://o0kamlxf03fq"
+path="res://.godot/imported/hearts.png-59082269e226c7d02a463b0d05a245b0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Images/GetImage.png"
-dest_files=["res://.godot/imported/GetImage.png-b25b6c920334324b44d2611b53fd339b.ctex"]
+source_file="res://Images/Animation/hearts.png"
+dest_files=["res://.godot/imported/hearts.png-59082269e226c7d02a463b0d05a245b0.ctex"]
 
 [params]
 
