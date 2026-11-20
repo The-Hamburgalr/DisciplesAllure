@@ -2,6 +2,7 @@ extends Area2D
 @onready var sprite_2d: Sprite2D = $Sprite2D
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 var enemy_health: float
+@onready var gpu_particles_2d: GPUParticles2D = $GPUParticles2D
 
 
 
@@ -14,6 +15,7 @@ var direction = -1.0
 
 func _ready() -> void:
 	enemy_health = 100
+	gpu_particles_2d.emitting = false
 	
 	
 func _process(delta: float) -> void:
@@ -41,4 +43,16 @@ func _on_area_shape_entered(area_rid: RID, area: Area2D, area_shape_index: int, 
 		enemy_health -= 34
 		if enemy_health <= 0:
 			set_deferred("monitoring", false)
+			gpu_particles_2d.emitting = true
+			sprite_2d.modulate = Color('8e8e8e')
+			await Globals.wait(.5)
+			sprite_2d.modulate = Color('575757')
+			await Globals.wait(.5)
+			sprite_2d.modulate = Color('383838')
+			await Globals.wait(.5)
+			sprite_2d.modulate = Color('000000')
 			hide()
+		else:
+			sprite_2d.modulate = Color('ff3316')
+			await Globals.wait(.2)
+			sprite_2d.modulate = Color('ffffff')
