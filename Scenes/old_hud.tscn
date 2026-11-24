@@ -205,8 +205,8 @@ offset_bottom = 40.0
 
 [node name="cooldown" type="Label" parent="Control/Control" unique_id=1368972777]
 layout_mode = 0
-offset_left = 948.0
+offset_left = 967.0
 offset_top = 112.0
-offset_right = 1023.0
+offset_right = 1042.0
 offset_bottom = 135.0
 text = "cooldown"
