@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dirhljhmmnppa"
-path="res://.godot/imported/Sprite_Ai.png-a0252e0cb7ac235aa5e892afbd65457b.ctex"
+uid="uid://bifqh4hj45f6f"
+path="res://.godot/imported/Tilesheet.png-743c1baaa103fc0bdd13f7416206afc5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Images/Sprite_Ai.png"
-dest_files=["res://.godot/imported/Sprite_Ai.png-a0252e0cb7ac235aa5e892afbd65457b.ctex"]
+source_file="res://Images/Tilesheet.png"
+dest_files=["res://.godot/imported/Tilesheet.png-743c1baaa103fc0bdd13f7416206afc5.ctex"]
 
 [params]
 

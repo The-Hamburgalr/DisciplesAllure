@@ -35,6 +35,7 @@ func _on_timer_timeout() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "CharacterBody2D":
 		Globals.health -= 30.0
+		Globals.player_hurt = true
 		print(Globals.health)
 
 

@@ -16,6 +16,7 @@ var standing_direction
 
 
 
+
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
@@ -105,3 +106,13 @@ func _physics_process(delta: float) -> void:
 		#gpu_particles_2d.flip_v = true
 		gpu_particles_2d_3.rotation_degrees = 180
 		#gpu_particles_2d_3.flip_v = true
+		
+	if Globals.player_hurt == true:
+		animated_sprite_2d.modulate = Color(0.984, 0.0, 0.0)
+		Globals.wait(.5)
+		animated_sprite_2d.modulate = Color(1.0, 1.0, 1.0)
+		Globals.wait(.5)
+		animated_sprite_2d.modulate = Color(0.984, 0.0, 0.0)
+		Globals.wait(.5)
+		animated_sprite_2d.modulate = Color(1.0, 1.0, 1.0)
+		Globals.player_hurt = false
