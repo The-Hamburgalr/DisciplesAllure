@@ -108,11 +108,11 @@ func _physics_process(delta: float) -> void:
 		#gpu_particles_2d_3.flip_v = true
 		
 	if Globals.player_hurt == true:
-		animated_sprite_2d.modulate = Color(0.984, 0.0, 0.0)
+		modulate = Color(0.984, 0.0, 0.0)
 		Globals.wait(.5)
-		animated_sprite_2d.modulate = Color(1.0, 1.0, 1.0)
+		modulate = Color(1.0, 1.0, 1.0)
 		Globals.wait(.5)
-		animated_sprite_2d.modulate = Color(0.984, 0.0, 0.0)
+		modulate = Color(0.984, 0.0, 0.0)
 		Globals.wait(.5)
-		animated_sprite_2d.modulate = Color(1.0, 1.0, 1.0)
+		modulate = Color(1.0, 1.0, 1.0)
 		Globals.player_hurt = false
