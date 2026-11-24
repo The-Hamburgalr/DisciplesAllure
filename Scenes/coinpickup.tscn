@@ -1,35 +1,81 @@
 [gd_scene format=3 uid="uid://cg5rto5rdd16l"]
 
 [ext_resource type="Texture2D" uid="uid://corhcnumqah14" path="res://Images/GetImage.png" id="1_6uwg7"]
+[ext_resource type="Script" uid="uid://w3mhhbrqrk63" path="res://Scenes/coinpickup.gd" id="1_mke1r"]
+[ext_resource type="AudioStream" uid="uid://qssmo6vofiqm" path="res://Sounds/160503__timmy_h123__item_05.wav" id="3_owe2e"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_71vtc"]
 
 [sub_resource type="Animation" id="Animation_mke1r"]
 length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
 
 [sub_resource type="Animation" id="Animation_owe2e"]
 resource_name = "spinning"
+length = 0.8
 loop_mode = 1
+step = 0.085
+
+[sub_resource type="Animation" id="Animation_6uwg7"]
+resource_name = "spinning_coin"
+length = 0.975
+loop_mode = 1
+step = 0.05
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45000002),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_sk6cx"]
 _data = {
 &"RESET": SubResource("Animation_mke1r"),
-&"spinning": SubResource("Animation_owe2e")
+&"spinning": SubResource("Animation_owe2e"),
+&"spinning_coin": SubResource("Animation_6uwg7")
 }
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_aydnq"]
+
 [node name="Coinpickup" type="CharacterBody2D" unique_id=184852553]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("1_mke1r")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2055731963]
 shape = SubResource("CircleShape2D_71vtc")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1414132100]
 libraries/ = SubResource("AnimationLibrary_sk6cx")
-autoplay = &"spinning"
-
-[node name="Area2D" type="Area2D" parent="." unique_id=1102575926]
+autoplay = &"spinning_coin"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=615985849]
 texture = ExtResource("1_6uwg7")
 hframes = 3
 vframes = 4
-frame = 9
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1102575926]
+collision_layer = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1994994088]
+shape = SubResource("CircleShape2D_aydnq")
+
+[node name="160503TimmyH123Item05" type="AudioStreamPlayer" parent="." unique_id=2097317103]
+stream = ExtResource("3_owe2e")
