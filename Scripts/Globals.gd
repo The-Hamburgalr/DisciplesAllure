@@ -11,6 +11,8 @@ var spell_id
 var fireball_cooldown
 var double_jump_cooldown: bool = false
 var player_hurt: bool = false
+var spawn_coin: bool
+var coin_cords: Vector2
 
 func wait(seconds: float) -> void:
 	await get_tree().create_timer(seconds).timeout

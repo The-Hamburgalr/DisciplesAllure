@@ -30,7 +30,10 @@ func _on_timer_timeout() -> void:
 
 
 
-
+func died():
+	Globals.spawn_coin = true
+	Globals.coin_cords = Vector2(global_position.x, global_position.y)
+	Globals.spawn_coin = false
 
 func _on_body_entered(body: Node2D) -> void:
 	if body.name == "CharacterBody2D":

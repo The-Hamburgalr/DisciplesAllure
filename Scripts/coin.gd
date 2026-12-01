@@ -2,24 +2,26 @@ extends StaticBody2D
 var coin_ammount: int = Globals.coin_ammount
 @onready var collision_shape_2d: CollisionShape2D = $Area2D/CollisionShape2D
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
-var dissable_coin: bool = false
+var dissable_coin: bool = true
 
 
-
+func _ready() -> void:
+	dissable_coin = true
+	animated_sprite_2d.hide()
 
 func coin_collected():
 	Globals.coin_ammount += 1
 	animated_sprite_2d.hide()
 	dissable_coin = true
-	await Globals.wait(15)
-	animated_sprite_2d.show()
-	dissable_coin = false
 	
 	
 	
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("add coins(remove later)"):
 		coin_collected()
+	if Globals.spawn_coin == true:
+		set_global_position(Globals.coin_cords)
+		dissable_coin = false
 		#print('help', 'coin_ammount', coin_ammount)
 	
 
