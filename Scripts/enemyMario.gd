@@ -31,8 +31,10 @@ func _on_timer_timeout() -> void:
 
 
 func died():
+	print('died')
 	Globals.spawn_coin = true
 	Globals.coin_cords = Vector2(global_position.x, global_position.y)
+	await Globals.wait(0.016)
 	Globals.spawn_coin = false
 
 func _on_body_entered(body: Node2D) -> void:
@@ -56,6 +58,7 @@ func _on_area_shape_entered(area_rid: RID, area: Area2D, area_shape_index: int, 
 			await Globals.wait(.5)
 			sprite_2d.modulate = Color('000000')
 			hide()
+			died()
 		else:
 			sprite_2d.modulate = Color('ff3316')
 			await Globals.wait(.2)
