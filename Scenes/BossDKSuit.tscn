@@ -1,10 +1,39 @@
 [gd_scene format=3 uid="uid://bnyjyxuyr4mti"]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_dxl17"]
-load_path = "res://.godot/imported/Screenshot 2026-01-29 130556.png-f29337481cdb58a8edddb67512e83d83.ctex"
+[ext_resource type="Texture2D" uid="uid://c5dj2c2sm3o1c" path="res://Images/job.png" id="1_d5m0a"]
+[ext_resource type="Script" uid="uid://cboag0su5e3ed" path="res://Scenes/boss_dk_suit.gd" id="1_x8kk5"]
+[ext_resource type="Texture2D" uid="uid://dm5notog2mngs" path="res://Images/particals/pixil-frame-0(3).png" id="3_wfnk7"]
 
-[node name="BossDkSuit" type="Node2D" unique_id=2083315928]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_71vtc"]
+size = Vector2(240, 320)
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_5wdt7"]
+particle_flag_disable_z = true
+emission_shape = 1
+emission_sphere_radius = 25.09
+gravity = Vector3(0, -15, 0)
+
+[node name="BossDkSuit" type="Area2D" unique_id=1757445426]
+script = ExtResource("1_x8kk5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1190416183]
-scale = Vector2(4, 4)
-texture = SubResource("CompressedTexture2D_dxl17")
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_d5m0a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1278380571]
+shape = SubResource("RectangleShape2D_71vtc")
+
+[node name="Timer" type="Timer" parent="." unique_id=1534665585]
+wait_time = 2.0
+autostart = true
+
+[node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=1137198730]
+emitting = false
+amount = 35
+texture = ExtResource("3_wfnk7")
+lifetime = 3.59
+process_material = SubResource("ParticleProcessMaterial_5wdt7")
+
+[connection signal="area_shape_entered" from="." to="." method="_on_area_shape_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
