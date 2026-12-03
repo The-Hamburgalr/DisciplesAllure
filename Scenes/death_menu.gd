@@ -6,12 +6,13 @@ func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	visible = false
 
-func _process(delta: float) -> void:
-	if Globals.player_dead == true:
+func _physics_process(delta: float) -> void:
+	if Globals.player_dead:
+		Globals.player_dead= false
 		death_screen()
 
 func death_screen() -> void:
-	pause_toggle = !pause_toggle
+	pause_toggle = true
 	get_tree().paused = pause_toggle
 	visible = pause_toggle
 	if pause_toggle:
