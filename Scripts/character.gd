@@ -27,8 +27,6 @@ func _process(_delta: float) -> void:
 		camera_2d.offset.y = 60
 	elif Input.is_action_just_released("look down"):
 		camera_2d.offset.y =-70
-	if Input.is_action_just_pressed('exit'):
-		get_tree().change_scene_to_file("res://Scenes/pause_menu.tscn")
 	Globals.staff_position_cords = Vector2(staff.global_position.x, staff.global_position.y)
 
 
@@ -36,7 +34,7 @@ func _process(_delta: float) -> void:
 func _physics_process(delta: float) -> void:
 	#stops evering when player dies
 	if !alive:
-		return
+		pass
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta

@@ -58,11 +58,11 @@ func _damage(damage: int):
 	Globals.health -= damage
 	health.value = Globals.health
 	if health.value <= 0.0:
-		die()
+		Globals.player_dead = true
 
 func check_health():
 	if health.value == 0:
-		die()
+		Globals.player_dead = true
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

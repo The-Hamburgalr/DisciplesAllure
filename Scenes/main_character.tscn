@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://b5lxqgcvv3iml" path="res://Scenes/old_hud.tscn" id="8_1fj1i"]
 [ext_resource type="Script" uid="uid://c8071ego0m8nn" path="res://Scenes/pausemenu.gd" id="9_esnnb"]
 [ext_resource type="FontFile" uid="uid://buj7g0k6flto0" path="res://go3v2.ttf" id="10_esnnb"]
+[ext_resource type="Script" uid="uid://8q3c8o1vv6x6" path="res://Scenes/death_menu.gd" id="11_2o0tg"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5av31"]
 atlas = ExtResource("4_024ki")
@@ -394,6 +395,44 @@ layout_mode = 2
 theme_override_fonts/font = ExtResource("10_esnnb")
 theme_override_font_sizes/font_size = 50
 text = "Quit"
+
+[node name="death menu" type="Control" parent="CanvasLayer" unique_id=929493128]
+layout_mode = 3
+anchors_preset = 0
+offset_left = -3.0
+offset_top = 4.0
+offset_right = 37.0
+offset_bottom = 44.0
+script = ExtResource("11_2o0tg")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/death menu" unique_id=1605430235]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 222.0
+offset_right = 922.0
+offset_bottom = 427.0
+alignment = 1
+
+[node name="Label" type="Label" parent="CanvasLayer/death menu/VBoxContainer" unique_id=221836144]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_fonts/font = ExtResource("10_esnnb")
+theme_override_font_sizes/font_size = 50
+text = "you died"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="menu" type="Button" parent="CanvasLayer/death menu/VBoxContainer" unique_id=1502855546]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_esnnb")
+theme_override_font_sizes/font_size = 50
+text = "menu"
+
+[node name="restart" type="Button" parent="CanvasLayer/death menu/VBoxContainer" unique_id=1943238265]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("10_esnnb")
+theme_override_font_sizes/font_size = 50
+text = "restart"
 
 [connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Resume" to="CanvasLayer/PauseMenu" method="_on_resume_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Restart" to="CanvasLayer/PauseMenu" method="_on_restart_pressed"]
