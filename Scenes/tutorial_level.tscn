@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://b640ceeocy74x" path="res://Scenes/coin.tscn" id="5_b8nu6"]
 [ext_resource type="PackedScene" uid="uid://daqrv10n0d8ww" path="res://Scenes/fireball.tscn" id="8_105ll"]
 [ext_resource type="PackedScene" uid="uid://dn8320jldxhi5" path="res://Scenes/mario.tscn" id="8_ptwdd"]
+[ext_resource type="PackedScene" uid="uid://bnyjyxuyr4mti" path="res://Scenes/BossDKSuit.tscn" id="9_ptwdd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3jdy6"]
 texture = ExtResource("1_addnb")
@@ -591,5 +592,8 @@ position = Vector2(1001, 429)
 
 [node name="enemyMario5" parent="." unique_id=1915864739 instance=ExtResource("8_ptwdd")]
 position = Vector2(1258, 335)
+
+[node name="BossDkSuit" parent="." unique_id=1757445426 instance=ExtResource("9_ptwdd")]
+position = Vector2(735, 438)
 
 [connection signal="body_shape_entered" from="Area2D" to="Area2D" method="_on_body_shape_entered"]

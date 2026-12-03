@@ -14,7 +14,7 @@ var direction = -1.0
 
 
 func _ready() -> void:
-	enemy_health = 10000
+	enemy_health = 10
 	gpu_particles_2d.emitting = false
 	
 	

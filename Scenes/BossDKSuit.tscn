@@ -14,6 +14,8 @@ emission_sphere_radius = 25.09
 gravity = Vector3(0, -15, 0)
 
 [node name="BossDkSuit" type="Area2D" unique_id=1757445426]
+collision_layer = 7
+collision_mask = 7
 script = ExtResource("1_x8kk5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1190416183]
