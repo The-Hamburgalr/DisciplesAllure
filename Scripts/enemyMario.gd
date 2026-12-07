@@ -3,6 +3,7 @@ extends Area2D
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 var enemy_health: float
 @onready var gpu_particles_2d: GPUParticles2D = $GPUParticles2D
+var rand_num: int
 
 
 
@@ -32,7 +33,10 @@ func _on_timer_timeout() -> void:
 
 func died():
 	print('died')
-	Globals.spawn_coin = true
+	rand_num = randf_range(0, 100)
+	print(rand_num)
+	if rand_num > 25:
+		Globals.spawn_coin = true
 	Globals.coin_cords = Vector2(global_position.x, global_position.y)
 	await Globals.wait(0.016)
 	Globals.spawn_coin = false

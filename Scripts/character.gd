@@ -114,3 +114,11 @@ func _physics_process(delta: float) -> void:
 		Globals.wait(.5)
 		modulate = Color(1.0, 1.0, 1.0)
 		Globals.player_hurt = false
+
+
+
+	
+
+
+func _on_menu_pressed() -> void:
+	pass # Replace with function body.

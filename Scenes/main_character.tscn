@@ -437,3 +437,4 @@ text = "restart"
 [connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Resume" to="CanvasLayer/PauseMenu" method="_on_resume_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Restart" to="CanvasLayer/PauseMenu" method="_on_restart_pressed"]
 [connection signal="pressed" from="CanvasLayer/PauseMenu/VBoxContainer/Quit" to="CanvasLayer/PauseMenu" method="_on_quit_pressed"]
+[connection signal="pressed" from="CanvasLayer/death menu/VBoxContainer/menu" to="CanvasLayer/death menu" method="_on_menu_pressed"]
