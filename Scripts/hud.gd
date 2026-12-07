@@ -17,6 +17,7 @@ var spell_id: int = 0
 var konami: int = 1
 @onready var cooldown: Label = $Control/Control/cooldown
 var time_left: float = 0.0
+@onready var timer: Timer = $Control/Control/Timer
 
 func mana_bar_flash():
 	mana.self_modulate =Color(0.361, 0.737, 0.89)
@@ -47,11 +48,11 @@ func _ready() -> void:
 	
 func countdown(seconds: int):
 	cooldown.show()
-	time_left = seconds
-	while time_left >= 0:
-		time_left -= 0.01
-		cooldown.text = str(time_left)
+	timer.start(seconds)
+	while timer.time_left != 0:
+		cooldown.text = str(snapped(timer.time_left, 0.01))
 		await Globals.wait(0.01)
+	await timer
 	cooldown.hide()
 	
 func _damage(damage: int):
@@ -73,11 +74,11 @@ func _process(delta: float) -> void:
 	coin_ammount = Globals.coin_ammount
 	if Globals.fireball_cooldown == true:
 		countdown(2)
-		await Globals.wait(2)
+		await timer
 		Globals.fireball_cooldown = false
 	if Globals.double_jump_cooldown == true:
 		countdown(2)
-		await Globals.wait(3)
+		await timer
 		Globals.double_jump_cooldown = false
 	check_health()
 	if Input.is_action_just_pressed("hurt (remove later)"):
