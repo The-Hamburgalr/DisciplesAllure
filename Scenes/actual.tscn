@@ -314,6 +314,6 @@ position = Vector2(396, 588)
 position = Vector2(63, 387)
 
 [node name="enemyMario" parent="." unique_id=69851127 instance=ExtResource("8_yik6f")]
-position = Vector2(530, 576)
+position = Vector2(2658, 447)
 
 [connection signal="body_shape_entered" from="Area2D" to="Area2D" method="_on_body_shape_entered"]
