@@ -76,8 +76,8 @@ func _process(delta: float) -> void:
 		await Globals.wait(2)
 		Globals.fireball_cooldown = false
 	if Globals.double_jump_cooldown == true:
-		countdown(1)
-		await Globals.wait(1)
+		countdown(2)
+		await Globals.wait(3)
 		Globals.double_jump_cooldown = false
 	check_health()
 	if Input.is_action_just_pressed("hurt (remove later)"):
