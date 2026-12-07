@@ -8,6 +8,9 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if Globals.player_dead:
+		#get_tree().paused = Globals.player_dead
+		set_process_unhandled_key_input(false)
+		await Globals.wait(3)
 		Globals.player_dead= false
 		death_screen()
 

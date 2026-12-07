@@ -34,7 +34,10 @@ func _process(_delta: float) -> void:
 func _physics_process(delta: float) -> void:
 	#stops evering when player dies
 	if !alive:
+		#I don't know what this does but I'm too scared to delete it
 		pass
+	if Globals.player_dead == true:
+		animated_sprite_2d.play("dead")
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
