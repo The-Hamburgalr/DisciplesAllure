@@ -180,7 +180,7 @@ offset_left = 966.0
 offset_top = 81.0
 offset_right = 1006.0
 offset_bottom = 104.0
-text = "shield"
+text = "Teleport"
 
 [node name="Label2" type="Label" parent="Control" unique_id=2018182573]
 layout_mode = 0
@@ -189,14 +189,6 @@ offset_top = 81.0
 offset_right = 1006.0
 offset_bottom = 104.0
 text = "double jump"
-
-[node name="Label3" type="Label" parent="Control" unique_id=1127386615]
-layout_mode = 0
-offset_left = 966.0
-offset_top = 81.0
-offset_right = 1006.0
-offset_bottom = 104.0
-text = "wall"
 
 [node name="Control" type="Control" parent="Control" unique_id=1307509350]
 anchors_preset = 0

@@ -79,7 +79,7 @@ position = Vector2(4, 2)
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_0ltdr")
 autoplay = "default"
-frame_progress = 0.4965062
+frame_progress = 0.20533685
 offset = Vector2(0.495, 0)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1037113729]

@@ -13,7 +13,6 @@ var spell_id: int = 0
 @onready var animated_sprite_2d: AnimatedSprite2D = $Control/AnimatedSprite2D
 @onready var label: Label = $Control/Label
 @onready var label_2: Label = $Control/Label2
-@onready var label_3: Label = $Control/Label3
 var konami: int = 1
 @onready var cooldown: Label = $Control/Control/cooldown
 var time_left: float = 0.0
@@ -43,7 +42,6 @@ func _ready() -> void:
 	animated_sprite_2d.show()
 	label.hide()
 	label_2.hide()
-	label_3.hide()
 	cooldown.hide()
 	
 func countdown(seconds: int):
@@ -90,56 +88,43 @@ func _process(delta: float) -> void:
 		print("flash")
 	if Input.is_action_just_pressed("change spell right"):
 		spell_id += 1
-		if spell_id >= 4:
+		if spell_id >= 3:
 			spell_id = 0
 		if spell_id == 0:
 			animated_sprite_2d.show()
 			label.hide()
 			label_2.hide()
-			label_3.hide()
 		elif  spell_id == 1:
 			animated_sprite_2d.hide()
 			label.show()
 			label_2.hide()
-			label_3.hide()
 		elif  spell_id == 2:
 			animated_sprite_2d.hide()
 			label.hide()
 			label_2.show()
-			label_3.hide()
-		elif  spell_id == 3:
-			animated_sprite_2d.hide()
-			label.hide()
-			label_2.hide()
-			label_3.show()
 			
 	if Input.is_action_just_pressed("change spell left"):
 		spell_id -= 1
 		print(spell_id)
 		if spell_id < 0:
-			spell_id = 3
+			spell_id = 2
 		if spell_id == 0:
 			animated_sprite_2d.show()
 			label.hide()
 			label_2.hide()
-			label_3.hide()
 		elif  spell_id == 1:
 			animated_sprite_2d.hide()
 			label.show()
 			label_2.hide()
-			label_3.hide()
 		elif  spell_id == 2:
 			animated_sprite_2d.hide()
 			label.hide()
 			label_2.show()
-			label_3.hide()
-		elif  spell_id == 3:
-			animated_sprite_2d.hide()
-			label.hide()
-			label_2.hide()
-			label_3.show()
 		
-		
+	if Input.is_action_just_pressed("cast spell") and spell_id == 2 and Globals.mana == 100 and coin_ammount > 0:
+		Globals.mana -=100
+		print("casino")
+		get_tree().change_scene_to_file("res://Scenes/casino.tscn")
 	#konami code I will get it to work later -steven
 	#if Input.is_action_just_pressed("konami code up"):
 		#konami += 1
