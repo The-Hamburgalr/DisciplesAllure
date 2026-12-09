@@ -45,6 +45,7 @@ func _ready() -> void:
 	cooldown.hide()
 	
 func countdown(seconds: int):
+	mana.value = Globals.mana
 	cooldown.show()
 	timer.start(seconds)
 	while timer.time_left != 0:
@@ -121,8 +122,8 @@ func _process(delta: float) -> void:
 			label.hide()
 			label_2.show()
 		
-	if Input.is_action_just_pressed("cast spell") and spell_id == 2 and Globals.mana == 100 and coin_ammount > 0:
-		Globals.mana -=100
+	if Input.is_action_just_pressed("cast spell") and spell_id == 1 and Globals.mana == 100 and coin_ammount > 0:
+		Globals.mana = 0
 		print("casino")
 		get_tree().change_scene_to_file("res://Scenes/casino.tscn")
 	#konami code I will get it to work later -steven

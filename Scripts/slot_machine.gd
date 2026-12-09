@@ -14,12 +14,14 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if Input.is_action_just_pressed("accept") and on_slotmachine == true:
+		rand_num = randf_range(0, 100)
 		if Globals.coin_ammount <= 0:
-			Globals.health -= 50
+			Globals.health -= 25
+			if rand_num <= 2.5:
+				mana_orb.show()
 		else:
 			Globals.coin_ammount -= 1
-			rand_num = randf_range(0, 100)
-			if rand_num > 5:
+			if rand_num <= 2.5:
 				mana_orb.show()
 
 
