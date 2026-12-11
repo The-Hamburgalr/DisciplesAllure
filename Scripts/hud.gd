@@ -122,11 +122,11 @@ func _process(delta: float) -> void:
 			label.hide()
 			label_2.show()
 		
-	if Input.is_action_just_pressed("cast spell") and spell_id == 1 and Globals.mana == 100 and coin_ammount > 0 and Globals.in_casino == false:
+	if Input.is_action_just_pressed("cast spell") and spell_id == 1 and Globals.mana == 100 and Globals.in_casino == false:
 		Globals.mana = 0
 		print("casino")
 		get_tree().change_scene_to_file("res://Scenes/casino.tscn")
-	elif Input.is_action_just_pressed("cast spell") and spell_id == 1 and Globals.mana == 100 and coin_ammount > 0 and Globals.in_casino:
+	elif Input.is_action_just_pressed("cast spell") and spell_id == 1 and Globals.mana == 100 and Globals.in_casino:
 		Globals.mana -= 25
 		get_tree().change_scene_to_file("res://Scenes/tutorial_level.tscn")
 	#konami code I will get it to work later -steven
