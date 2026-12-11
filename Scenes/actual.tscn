@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://80mm23mxf0em" path="res://Images/tilemap/Dirt.png" id="3_teldw"]
 [ext_resource type="Script" uid="uid://dtaaeb6w0khvq" path="res://Scenes/Coin spawner.gd" id="4_aht33"]
 [ext_resource type="Script" uid="uid://cwknxednd6eqh" path="res://Scenes/area_2d.gd" id="5_6resh"]
+[ext_resource type="PackedScene" uid="uid://eoavwerq25dv" path="res://Scenes/mana_orb.tscn" id="5_a0sts"]
 [ext_resource type="PackedScene" uid="uid://b640ceeocy74x" path="res://Scenes/coin.tscn" id="6_erpw2"]
 [ext_resource type="PackedScene" uid="uid://daqrv10n0d8ww" path="res://Scenes/fireball.tscn" id="7_rvmf4"]
 [ext_resource type="PackedScene" uid="uid://dn8320jldxhi5" path="res://Scenes/mario.tscn" id="8_yik6f"]
@@ -307,7 +308,10 @@ position = Vector2(32, 821)
 scale = Vector2(16.4, 1)
 shape = SubResource("RectangleShape2D_so1ba")
 
-[node name="coin" parent="." unique_id=1196702076 instance=ExtResource("6_erpw2")]
+[node name="mana_orb" parent="Area2D" unique_id=1196702076 instance=ExtResource("5_a0sts")]
+position = Vector2(1190, -251)
+
+[node name="coin" parent="." unique_id=1860489771 instance=ExtResource("6_erpw2")]
 position = Vector2(396, 588)
 
 [node name="fireball" parent="." unique_id=703517184 instance=ExtResource("7_rvmf4")]
