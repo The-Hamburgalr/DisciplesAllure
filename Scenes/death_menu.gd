@@ -9,9 +9,11 @@ func _ready() -> void:
 func _physics_process(delta: float) -> void:
 	if Globals.player_dead:
 		set_physics_process(false) 
-		await Globals.wait(3)
-		Globals.player_dead= false
+		Globals.player_dead = false
 		death_screen()
+		
+		Globals.health = 100
+		
 
 func pause_and_unpause() -> void:
 	pause_toggle = !pause_toggle
@@ -27,7 +29,9 @@ func death_screen() -> void:
 
 func _on_menu_pressed() -> void:
 	pause_and_unpause()
-	
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	get_tree().change_scene_to_file("res://Scenes/main_menu.tscn")
+	
+	
 	
 	
