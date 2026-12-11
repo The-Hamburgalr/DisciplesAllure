@@ -14,6 +14,7 @@ var player_hurt: bool = false
 var spawn_coin: bool
 var coin_cords: Vector2
 var player_dead: bool = false
+var in_casino:bool = false
 
 func wait(seconds: float) -> void:
 	await get_tree().create_timer(seconds).timeout
