@@ -13,6 +13,7 @@ var standing_direction
 @onready var gpu_particles_2d: GPUParticles2D = $staff_body/staff/GPUParticles2D
 @onready var jump: AudioStreamPlayer2D = $Jump
 @onready var camera_2d: Camera2D = $Camera2D
+@onready var hud: Control = $CanvasLayer/Hud
 
 
 
@@ -128,7 +129,10 @@ func _physics_process(delta: float) -> void:
 		Globals.wait(.5)
 		modulate = Color(1.0, 1.0, 1.0)
 		Globals.player_hurt = false
-
+	if Globals.player_dead == true:
+		hud.hide()
+	elif Globals.player_dead == false:
+		hud.show()    
 
 
 	
