@@ -17,6 +17,7 @@ var konami: int = 1
 @onready var cooldown: Label = $Control/Control/cooldown
 var time_left: float = 0.0
 @onready var timer: Timer = $Control/Control/Timer
+var jump_repeat: bool = false
 
 func mana_bar_flash():
 	mana.self_modulate =Color(0.361, 0.737, 0.89)
@@ -75,9 +76,11 @@ func _process(delta: float) -> void:
 		countdown(2)
 		await timer
 		Globals.fireball_cooldown = false
-	if Globals.double_jump_cooldown == true:
+	if Globals.double_jump_cooldown == true and jump_repeat == false:
+		jump_repeat = true
 		countdown(2)
-		await timer
+		await timer.timeout
+		jump_repeat = false
 		Globals.double_jump_cooldown = false
 	check_health()
 	if Input.is_action_just_pressed("hurt (remove later)"):
