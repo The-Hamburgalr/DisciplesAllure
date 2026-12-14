@@ -213,7 +213,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"FREE_FALLING",
-"speed": 5.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -236,7 +236,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Jump",
-"speed": 5.0
+"speed": 8.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -444,8 +444,9 @@ texture_filter = 1
 position = Vector2(5.9604645e-07, -0.50000167)
 scale = Vector2(1.53125, 1.515625)
 sprite_frames = SubResource("SpriteFrames_so1ba")
-animation = &"FREE_FALLING"
+animation = &"Jump"
 autoplay = "standing"
+frame_progress = 0.8267459
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=633419603]
 texture_filter = 1

@@ -14,6 +14,7 @@ var standing_direction
 @onready var jump: AudioStreamPlayer2D = $Jump
 @onready var camera_2d: Camera2D = $Camera2D
 @onready var hud: Control = $CanvasLayer/Hud
+var playing: bool = false
 
 
 
@@ -60,6 +61,8 @@ func _physics_process(delta: float) -> void:
 		ground = 0
 		velocity.y = JUMP_VELOCITY
 		jump.play()
+		animated_sprite_2d.play("Jump")
+		await animated_sprite_2d.animation_finished
 		#print("ground")
 		#print(ground)
 	if Input.is_action_just_pressed("jump") and not is_on_floor() and Globals.spell_id == 2 and Globals.mana >= 6 and Globals.double_jump_cooldown == false and ground == 0:
@@ -69,10 +72,17 @@ func _physics_process(delta: float) -> void:
 		Globals.mana -= 6
 		jump.play()
 		Globals.double_jump_cooldown = true
+		animated_sprite_2d.play("Jump")
+		await animated_sprite_2d.animation_finished
 		#print("air")
 		#print(ground)
 		#print(Globals.double_jump_cooldown)
-
+	if velocity.y >= 1 and playing == false:
+		playing=true
+		animated_sprite_2d.play("FREE_FALLING")
+		await animated_sprite_2d.animation_finished
+		playing = false
+		
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
 	var direction := Input.get_axis("left", "right")
