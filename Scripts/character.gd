@@ -152,6 +152,7 @@ func player_died():
 	await animated_sprite_2d.animation_finished
 	print('dead')
 	animated_sprite_2d.play('dead')
+	await animated_sprite_2d.animation_finished
 	
 
 func _on_menu_pressed() -> void:
