@@ -42,7 +42,8 @@ func _physics_process(delta: float) -> void:
 		#I don't know what this does but I'm too scared to delete it
 		pass
 	if Globals.player_dead == true:
-		animated_sprite_2d.play("dead")
+		pass
+		#animated_sprite_2d.animation ="dead"
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta
@@ -61,7 +62,6 @@ func _physics_process(delta: float) -> void:
 		ground = 0
 		velocity.y = JUMP_VELOCITY
 		jump.play()
-		animated_sprite_2d.play("Jump")
 		#print("ground")
 		#print(ground)
 	if Input.is_action_just_pressed("jump") and not is_on_floor() and Globals.spell_id == 2 and Globals.mana >= 6 and Globals.double_jump_cooldown == false and ground == 0:
@@ -71,14 +71,16 @@ func _physics_process(delta: float) -> void:
 		Globals.mana -= 6
 		jump.play()
 		Globals.double_jump_cooldown = true
-		animated_sprite_2d.play("Jump")
 		#print("air")
 		#print(ground)
 		#print(Globals.double_jump_cooldown)
-	if velocity.y >= 1 and playing == false:
-		playing=true
-		animated_sprite_2d.play("FREE_FALLING")
-		playing = false
+	#if velocity.y >= 1 and playing == false:
+		#playing=true
+		#animated_sprite_2d.animation ="FREE_FALLING"
+		#await animated_sprite_2d.animation_finished == true
+		#playing = false
+	if Input.is_action_just_pressed("jump"):
+		animated_sprite_2d.animation ="Jump"
 		
 	# Get the input direction and handle the movement/deceleration.
 	# As good practice, you should replace UI actions with custom gameplay actions.
@@ -137,13 +139,20 @@ func _physics_process(delta: float) -> void:
 		modulate = Color(1.0, 1.0, 1.0)
 		Globals.player_hurt = false
 	if Globals.player_dead == true:
+		set_process_input(false)
 		hud.hide()
+		player_died()
 	elif Globals.player_dead == false:
 		hud.show()    
 
 
 	
-
+func player_died():
+	animated_sprite_2d.stop()
+	await animated_sprite_2d.animation_finished
+	print('dead')
+	animated_sprite_2d.play('dead')
+	
 
 func _on_menu_pressed() -> void:
 	pass # Replace with function body.

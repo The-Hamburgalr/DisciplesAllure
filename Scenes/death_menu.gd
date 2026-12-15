@@ -10,6 +10,7 @@ func _physics_process(delta: float) -> void:
 	if Globals.player_dead:
 		set_physics_process(false) 
 		Globals.player_dead = false
+		await Globals.wait(3)
 		death_screen()
 		
 		Globals.health = 100
