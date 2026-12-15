@@ -1,3 +1,6 @@
 [gd_scene format=3 uid="uid://cbfnqvqoviqp3"]
 
 [node name="TextBox" type="MarginContainer" unique_id=1244844728]
+
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=1161365576]
+layout_mode = 2

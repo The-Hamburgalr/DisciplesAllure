@@ -138,12 +138,7 @@ func _physics_process(delta: float) -> void:
 		Globals.wait(.5)
 		modulate = Color(1.0, 1.0, 1.0)
 		Globals.player_hurt = false
-	if Globals.player_dead == true:
-		set_process_input(false)
-		hud.hide()
-		player_died()
-	elif Globals.player_dead == false:
-		hud.show()    
+	 
 
 
 	
@@ -153,6 +148,12 @@ func player_died():
 	print('dead')
 	animated_sprite_2d.play('dead')
 	await animated_sprite_2d.animation_finished
+	if Globals.player_dead == true:
+		set_process_input(false)
+		hud.hide()
+		player_died()
+	elif Globals.player_dead == false:
+		hud.show()   
 	
 
 func _on_menu_pressed() -> void:
