@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://f4njwg2iwjjg"]
 
+[ext_resource type="Script" uid="uid://demiglfcg6ba7" path="res://Scenes/actual.gd" id="1_teldw"]
 [ext_resource type="Texture2D" uid="uid://c88bxgb370fva" path="res://Images/GetImage (1).png" id="1_tyop3"]
 [ext_resource type="PackedScene" uid="uid://cr52eh3l63kve" path="res://Scenes/main_character.tscn" id="2_tyop3"]
 [ext_resource type="Texture2D" uid="uid://80mm23mxf0em" path="res://Images/tilemap/Dirt.png" id="3_teldw"]
@@ -800,6 +801,7 @@ sources/2 = SubResource("TileSetAtlasSource_k8hhx")
 size = Vector2(357, 21)
 
 [node name="Actual" type="Node2D" unique_id=231228710]
+script = ExtResource("1_teldw")
 metadata/_edit_horizontal_guides_ = [-14810.0, 514.0]
 
 [node name="TileMapLayer2" type="TileMapLayer" parent="." unique_id=480894201]

@@ -52,7 +52,7 @@ func countdown(seconds: int):
 	while timer.time_left != 0:
 		cooldown.text = str(snapped(timer.time_left, 0.01))
 		await Globals.wait(0.01)
-	await timer
+	await timer.timeout
 	cooldown.hide()
 	
 func _damage(damage: int):
@@ -131,7 +131,7 @@ func _process(delta: float) -> void:
 		get_tree().change_scene_to_file("res://Scenes/casino.tscn")
 	elif Input.is_action_just_pressed("cast spell") and spell_id == 1 and Globals.mana == 100 and Globals.in_casino:
 		Globals.mana -= 25
-		get_tree().change_scene_to_file("res://Scenes/tutorial_level.tscn")
+		get_tree().change_scene_to_file("res://Scenes/actual.tscn")
 	#konami code I will get it to work later -steven
 	#if Input.is_action_just_pressed("konami code up"):
 		#konami += 1

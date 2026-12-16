@@ -53,7 +53,7 @@ func _physics_process(delta: float) -> void:
 		animated_sprite_2d.animation = 'Walking'
 		#replace will added running animation
 		#animated_sprite_2d.animation = 'running'
-	#elif 
+	else:
 		animated_sprite_2d.animation = 'standing'
 		#replace with idle animation
 
