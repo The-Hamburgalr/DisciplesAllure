@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dn8320jldxhi5"]
 
 [ext_resource type="Script" uid="uid://bkg1uafmatx4j" path="res://Scripts/enemyMario.gd" id="1_6lby2"]
-[ext_resource type="Texture2D" uid="uid://spxmf7xtgu5" path="res://Images/Kappa Initial.png" id="2_5ue2y"]
+[ext_resource type="Texture2D" uid="uid://ie2thduanr6s" path="res://Images/Kappa -1.png.png" id="2_wnnry"]
 [ext_resource type="Texture2D" uid="uid://dm5notog2mngs" path="res://Images/particals/pixil-frame-0(3).png" id="3_wnnry"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_aydnq"]
@@ -21,7 +21,7 @@ script = ExtResource("1_6lby2")
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1227601236]
 position = Vector2(-1.5, 0)
 scale = Vector2(1.046875, 1)
-texture = ExtResource("2_5ue2y")
+texture = ExtResource("2_wnnry")
 flip_h = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=656507374]
